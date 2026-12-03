@@ -15,9 +15,6 @@ export const BOOK_LABELS = {
   "ENG XAM": "Cambridge Official Handbook",
 };
 
-const EXAM_HISTORY_KEY = 'b2_exam_history';
-const SUGGESTIONS_KEY = 'b2_user_suggestions';
-
 export function getBooks() {
   const counts = {};
   for (const ex of exercisesData) {
@@ -141,7 +138,7 @@ export function startExam(bookFilter = 'all') {
   };
 }
 
-export function submitExam({ exam_id, student_name, student_device_id, book_filter, time_taken_seconds, answers }) {
+export function submitExam({ exam_id, book_filter, time_taken_seconds, answers }) {
   let totalScore = 0;
   const resultsDetail = [];
 
@@ -177,11 +174,8 @@ export function submitExam({ exam_id, student_name, student_device_id, book_filt
   const percentage = Math.round((totalScore / 12) * 1000) / 10;
   const passed = totalScore >= 8; // Cambridge 60%+ pass threshold
 
-  const record = {
-    id: exam_id,
-    student_name: student_name || 'Anonymous',
-    student_device_id: student_device_id || 'local',
-    mode: 'exam',
+  return {
+    exam_id,
     book_filter: book_filter || 'all',
     book_label: (book_filter && book_filter !== 'all') ? (BOOK_LABELS[book_filter] || book_filter) : 'All sources',
     total_score: totalScore,
@@ -189,67 +183,6 @@ export function submitExam({ exam_id, student_name, student_device_id, book_filt
     percentage,
     passed,
     time_taken_seconds: time_taken_seconds || 0,
-    submitted_at: new Date().toISOString(),
     results: resultsDetail
   };
-
-  saveExamToHistory(record);
-
-  return {
-    exam_id,
-    book_filter: book_filter || 'all',
-    book_label: record.book_label,
-    total_score: totalScore,
-    max_score: 12,
-    percentage,
-    passed,
-    time_taken_seconds: time_taken_seconds || 0,
-    results: resultsDetail
-  };
-}
-
-export function saveExamToHistory(record) {
-  try {
-    const history = getExamHistory();
-    history.unshift(record);
-    const trimmed = history.slice(0, 50); // Keep last 50 attempts
-    localStorage.setItem(EXAM_HISTORY_KEY, JSON.stringify(trimmed));
-  } catch (err) {
-    console.error('Failed to save exam history', err);
-  }
-}
-
-export function getExamHistory(studentDeviceId) {
-  try {
-    const raw = localStorage.getItem(EXAM_HISTORY_KEY);
-    if (!raw) return [];
-    const list = JSON.parse(raw);
-    if (!Array.isArray(list)) return [];
-    if (studentDeviceId) {
-      return list.filter(item => !item.student_device_id || item.student_device_id === studentDeviceId);
-    }
-    return list;
-  } catch (err) {
-    console.error('Failed to load exam history', err);
-    return [];
-  }
-}
-
-export function submitSuggestion(exerciseId, studentName, suggestedAnswer) {
-  try {
-    const raw = localStorage.getItem(SUGGESTIONS_KEY) || '[]';
-    const suggestions = JSON.parse(raw);
-    suggestions.push({
-      id: Date.now(),
-      exercise_id: exerciseId,
-      student_name: studentName || 'Anonymous',
-      suggested_answer: suggestedAnswer,
-      created_at: new Date().toISOString()
-    });
-    localStorage.setItem(SUGGESTIONS_KEY, JSON.stringify(suggestions));
-    return { ok: true };
-  } catch (err) {
-    console.error('Failed to store suggestion', err);
-    return { ok: false };
-  }
 }

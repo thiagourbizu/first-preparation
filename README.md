@@ -10,12 +10,15 @@ Contains a curated database of **820 verified Cambridge practice tasks** extract
 
 ## 🌟 Key Features
 
-- **Zero-Friction Student Access**: Students enter their name once on their phone or computer. Device-level identification (`localStorage`) syncs their attempts and scores without passwords.
 - **Strict Cambridge Rule Compliance**:
   - Keyword must remain unchanged.
   - 2 to 5 words constraint strictly verified.
   - 100% exact match evaluation.
   - Built-in contraction tolerance (`didn't let him go` $\equiv$ `did not let him go`).
+- **Three Learning Sections**:
+  - **Phrasal**: study the phrasal-verb list and test yourself with quick multiple-choice rounds.
+  - **Re-write**: switch between **Practice** and **Timed Exam** for key word transformation.
+  - **Word Formation**: coming soon.
 - **Official Exam Simulation**:
   - 6 random tasks (official Cambridge Part 4 format).
   - 10-minute countdown timer with visual progress bar.
@@ -24,8 +27,6 @@ Contains a curated database of **820 verified Cambridge practice tasks** extract
   - Instant question-by-question check with grammar explanations.
   - Real-time word counter (flags $< 2$ or $> 5$ words).
   - Dataset selector (filter by Book 0, Book 1, Book 2, Flo-Joe, ESL Lounge, or All sources).
-- **Local History & Progress**:
-  - Track exam attempts, scores, and completion times saved directly in the browser.
 - **Modern Minimalist UI**:
   - Nordic Rationalist aesthetic: clean, light-mode design with high typography hierarchy.
   - Fast, thumb-friendly mobile layout designed for smartphones, tablets, and desktops.

@@ -7,13 +7,6 @@ import {
   submitExam as processExamSubmit
 } from '../services/exerciseService.js'
 
-const props = defineProps({
-  studentName: { type: String, default: 'Anonymous' },
-  studentDeviceId: { type: String, required: true }
-})
-
-const emit = defineEmits(['view-history'])
-
 // Books / dataset sources
 const books = ref([])
 const totalExercises = ref(0)
@@ -145,8 +138,6 @@ async function submitExam(isAuto = false) {
   try {
     const data = processExamSubmit({
       exam_id: examId.value,
-      student_name: props.studentName || 'Anonymous',
-      student_device_id: props.studentDeviceId,
       book_filter: selectedBook.value,
       time_taken_seconds: timeTaken,
       answers: formattedAnswers
@@ -425,8 +416,6 @@ onUnmounted(() => {
           <span>Source: <strong class="text-nordic-700 font-semibold">{{ examResult.book_label || selectedBookLabel }}</strong></span>
           <span>·</span>
           <span>Time: {{ Math.floor(examResult.time_taken_seconds / 60) }}m {{ examResult.time_taken_seconds % 60 }}s</span>
-          <span>·</span>
-          <span>Student: {{ props.studentName || 'Anonymous' }}</span>
         </div>
 
         <div class="flex flex-wrap justify-center gap-3 pt-4">
@@ -441,12 +430,6 @@ onUnmounted(() => {
             class="px-5 py-2.5 rounded-xl border border-nordic-200 text-nordic-700 font-semibold text-xs hover:border-nordic-400 hover:bg-nordic-50 transition"
           >
             Change Dataset / Source
-          </button>
-          <button
-            @click="emit('view-history')"
-            class="px-5 py-2.5 rounded-xl border border-nordic-200 text-nordic-700 font-semibold text-xs hover:border-nordic-400 hover:bg-nordic-50 transition"
-          >
-            View Score History
           </button>
         </div>
       </div>
