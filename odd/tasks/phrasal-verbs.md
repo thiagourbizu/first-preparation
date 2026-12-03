@@ -26,6 +26,7 @@ Branch: `feature/phrasal-verbs` Â· Delivery: single PR to `main` when verified Â
 - `npm test`: 49 passing, 0 failing, 1 pre-existing TODO (grader keyword whole-word gate).
 - `npm run build`: succeeded. Lazy chunk `PhrasalVerbsView-*.js` = 29.35 kB (8.59 kB gzip), separate from the initial `index-*.js` (481.85 kB / 115.74 kB gzip), confirming the dataset is not in the initial bundle.
 - Dataset: 72 unique B2 entries, original definitions/examples, topics and separable/transitive notes; validated by tests.
+- `gentle-ai review assess --base-ref main --committed-only`: `risk: medium`, `review_due: false`, `review_due_reason: under_budget`. No native review started; the boundary stays pending until a high-risk commit or an explicit review request.
 
 ## Log
 
