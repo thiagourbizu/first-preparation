@@ -1,3 +1,5 @@
+import phrasalVerbsExtra from './phrasalVerbsExtra.js';
+
 // Curated B2 First phrasal verbs.
 // Definitions and example sentences are original; the scope follows the
 // Cambridge B2 First phrasal-verb list. Spanish meanings are neutral.
@@ -724,4 +726,6 @@ const phrasalVerbs = [
   }
 ];
 
-export default phrasalVerbs;
+const allPhrasalVerbs = [...phrasalVerbs, ...phrasalVerbsExtra];
+
+export default allPhrasalVerbs;
