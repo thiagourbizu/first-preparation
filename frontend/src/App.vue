@@ -1,5 +1,5 @@
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, defineAsyncComponent } from 'vue'
 import Navbar from './components/Navbar.vue'
 import PracticeView from './views/PracticeView.vue'
 import ExamView from './views/ExamView.vue'
@@ -7,13 +7,16 @@ import HistoryView from './views/HistoryView.vue'
 import AdminView from './views/AdminView.vue'
 import StudentNameModal from './components/StudentNameModal.vue'
 
+// Lazy-loaded so the phrasal-verb dataset stays out of the initial bundle.
+const PhrasalVerbsView = defineAsyncComponent(() => import('./views/PhrasalVerbsView.vue'))
+
 import {
   getDeviceId,
   getStudentName,
   setStudentName
 } from './services/storage'
 
-const currentMode = ref('practice') // 'practice' | 'exam' | 'history' | 'admin'
+const currentMode = ref('practice') // 'practice' | 'phrasal' | 'exam' | 'history' | 'admin'
 const studentName = ref('')
 const studentDeviceId = ref('')
 
@@ -55,6 +58,11 @@ onMounted(() => {
           :key="'practice'"
           :student-name="studentName"
           :student-device-id="studentDeviceId"
+        />
+
+        <PhrasalVerbsView
+          v-else-if="currentMode === 'phrasal'"
+          :key="'phrasal'"
         />
 
         <ExamView
