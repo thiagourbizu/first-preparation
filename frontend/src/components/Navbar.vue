@@ -11,7 +11,7 @@ const emit = defineEmits(['set-mode', 'edit-name', 'open-admin'])
 
 <template>
   <header class="w-full bg-white/95 border-b border-nordic-200 sticky top-0 z-40 backdrop-blur-sm">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2 sm:py-0 sm:h-16 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 sm:gap-4">
       
       <!-- Brand & Tag -->
       <div class="flex items-center gap-3 cursor-pointer" @click="emit('set-mode', 'practice')">
@@ -24,24 +24,36 @@ const emit = defineEmits(['set-mode', 'edit-name', 'open-admin'])
       </div>
 
       <!-- Segmented Control Tray (Center) -->
-      <nav class="flex items-center p-1 rounded-xl bg-nordic-100 border border-nordic-200 text-xs font-semibold">
+      <nav class="order-3 sm:order-none w-full sm:w-auto flex items-center p-1 rounded-xl bg-nordic-100 border border-nordic-200 text-xs font-semibold overflow-x-auto">
         <button
           @click="emit('set-mode', 'practice')"
           :class="[
-            'px-3.5 py-1.5 rounded-lg transition-all',
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
             currentMode === 'practice'
-              ? 'bg-white text-nordic-900 shadow-xs font-bold'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
               : 'text-nordic-500 hover:text-nordic-900'
           ]"
         >
           Practice
         </button>
         <button
+          @click="emit('set-mode', 'phrasal')"
+          title="Phrasal Verbs"
+          :class="[
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
+            currentMode === 'phrasal'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
+              : 'text-nordic-500 hover:text-nordic-900'
+          ]"
+        >
+          Phrasal
+        </button>
+        <button
           @click="emit('set-mode', 'exam')"
           :class="[
-            'px-3.5 py-1.5 rounded-lg transition-all',
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
             currentMode === 'exam'
-              ? 'bg-white text-nordic-900 shadow-xs font-bold'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
               : 'text-nordic-500 hover:text-nordic-900'
           ]"
         >
@@ -50,9 +62,9 @@ const emit = defineEmits(['set-mode', 'edit-name', 'open-admin'])
         <button
           @click="emit('set-mode', 'history')"
           :class="[
-            'px-3.5 py-1.5 rounded-lg transition-all',
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
             currentMode === 'history'
-              ? 'bg-white text-nordic-900 shadow-xs font-bold'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
               : 'text-nordic-500 hover:text-nordic-900'
           ]"
         >
