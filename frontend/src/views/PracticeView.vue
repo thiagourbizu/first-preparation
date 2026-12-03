@@ -1,17 +1,11 @@
 <script setup>
 import { ref, onMounted, computed, watch, nextTick } from 'vue'
-import { ArrowRight, RefreshCw, Check, X, MessageSquarePlus, CornerDownLeft } from 'lucide-vue-next'
+import { ArrowRight, RefreshCw, Check, X, CornerDownLeft } from 'lucide-vue-next'
 import {
   getBooks,
   getRandomExercise,
-  checkPracticeAnswer,
-  submitSuggestion as storeSuggestion
+  checkPracticeAnswer
 } from '../services/exerciseService.js'
-
-const props = defineProps({
-  studentName: { type: String, default: 'Anonymous' },
-  studentDeviceId: { type: String, required: true }
-})
 
 const books = ref([])
 const totalExercises = ref(0)
@@ -22,12 +16,6 @@ const userAnswer = ref('')
 const isEvaluating = ref(false)
 const result = ref(null)
 const seenIds = ref([])
-
-// Suggestion state
-const isSuggestOpen = ref(false)
-const suggestText = ref('')
-const isSubmittingSuggest = ref(false)
-const suggestFeedback = ref('')
 
 const inputRef = ref(null)
 
@@ -69,7 +57,6 @@ async function loadNextExercise() {
   isEvaluating.value = false
   result.value = null
   userAnswer.value = ''
-  suggestFeedback.value = ''
 
   try {
     const ex = getRandomExercise(selectedBook.value, seenIds.value.slice(-30))
@@ -110,35 +97,6 @@ function handleKeydown(e) {
   } else if (e.key === 'Escape' && !result.value) {
     userAnswer.value = ''
   }
-}
-
-async function submitSuggestion() {
-  if (!suggestText.value.trim() || isSubmittingSuggest.value) return
-  isSubmittingSuggest.value = true
-  suggestFeedback.value = ''
-
-  try {
-    storeSuggestion(
-      currentExercise.value.id,
-      props.studentName || 'Anonymous',
-      suggestText.value.trim()
-    )
-    suggestFeedback.value = 'Suggestion saved! Thank you.'
-    setTimeout(() => {
-      isSuggestOpen.value = false
-      suggestText.value = ''
-    }, 1200)
-  } catch (e) {
-    suggestFeedback.value = 'Failed to submit suggestion.'
-  } finally {
-    isSubmittingSuggest.value = false
-  }
-}
-
-function openSuggestModal() {
-  suggestText.value = userAnswer.value
-  suggestFeedback.value = ''
-  isSuggestOpen.value = true
 }
 
 watch(selectedBook, () => {
@@ -358,66 +316,8 @@ onMounted(async () => {
           {{ result.explanation }}
         </div>
 
-        <!-- Suggest Variant Action -->
-        <div v-if="!result.is_exact" class="pt-1">
-          <button
-            @click="openSuggestModal"
-            class="text-xs text-nordic-500 hover:text-nordic-800 flex items-center gap-1.5 transition underline cursor-pointer"
-          >
-            <MessageSquarePlus class="w-3.5 h-3.5" />
-            <span>Suggest your answer as an alternative valid variant</span>
-          </button>
-        </div>
-
       </div>
 
-    </div>
-
-    <!-- Suggestion Modal -->
-    <div v-if="isSuggestOpen" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-nordic-900/30 backdrop-blur-xs animate-fade-in">
-      <div class="bg-white rounded-2xl border border-nordic-200 w-full max-w-md p-6 shadow-xl space-y-4">
-        <h3 class="font-heading font-bold text-base text-nordic-900">
-          Suggest Alternative Variant
-        </h3>
-        <p class="text-xs text-nordic-500 leading-relaxed">
-          If your wording is grammatically correct and satisfies Cambridge rules, submit it for teacher review. Once approved, it will be added to the official answer key.
-        </p>
-
-        <form @submit.prevent="submitSuggestion" class="space-y-4">
-          <div>
-            <label class="text-[11px] font-semibold text-nordic-400 uppercase tracking-wider block mb-1">
-              Your Suggested Answer
-            </label>
-            <input
-              v-model="suggestText"
-              type="text"
-              required
-              class="w-full px-3 py-2 rounded-lg border border-nordic-300 bg-white text-nordic-900 font-mono text-sm focus:outline-none focus:border-cobalt"
-            />
-          </div>
-
-          <div v-if="suggestFeedback" class="text-xs font-semibold text-emerald-600">
-            {{ suggestFeedback }}
-          </div>
-
-          <div class="flex justify-end gap-2 pt-2">
-            <button
-              type="button"
-              @click="isSuggestOpen = false"
-              class="px-4 py-2 rounded-lg text-xs font-semibold text-nordic-500 hover:text-nordic-900"
-            >
-              Cancel
-            </button>
-            <button
-              type="submit"
-              :disabled="!suggestText.trim() || isSubmittingSuggest"
-              class="px-4 py-2 rounded-lg bg-nordic-900 text-white text-xs font-semibold hover:bg-cobalt transition"
-            >
-              Submit to Teacher
-            </button>
-          </div>
-        </form>
-      </div>
     </div>
 
   </div>
