@@ -1,6 +1,7 @@
 <script setup>
 import { computed, nextTick, reactive, ref } from 'vue';
-import { BookOpen, Lightbulb, RotateCcw, X } from 'lucide-vue-next';
+import { BookOpen, Lightbulb, RotateCcw, Sparkles, X } from 'lucide-vue-next';
+import WordFamilyPractice from '../components/WordFamilyPractice.vue';
 import {
   getWordFormationPassage,
   getWordFormationPassages,
@@ -17,6 +18,7 @@ const answers = reactive({});
 const submitted = ref(false);
 const result = ref(null);
 const resultEl = ref(null);
+const practiceMode = ref(false);
 
 const example = computed(() => passage.value.example);
 const gapMap = computed(
@@ -93,6 +95,16 @@ function reset() {
   result.value = null;
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
+
+function startPractice() {
+  practiceMode.value = true;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function leavePractice() {
+  practiceMode.value = false;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
 </script>
 
 <template>
@@ -102,49 +114,72 @@ function reset() {
       <div class="flex flex-wrap items-start justify-between gap-3">
         <div>
           <span class="text-xs font-semibold tracking-wider uppercase text-nordic-400">
-            Cambridge B2 First · Part 3
+            {{ practiceMode ? 'Cambridge B2 First · Word families' : 'Cambridge B2 First · Part 3' }}
           </span>
           <h1 class="font-heading font-bold text-2xl sm:text-3xl text-nordic-900">
-            Word Formation
+            {{ practiceMode ? 'Word Family Practice' : 'Word Formation' }}
           </h1>
         </div>
-        <span
-          class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-1 rounded-md bg-nordic-100 text-nordic-700 border border-nordic-200"
-        >
-          <BookOpen class="w-3.5 h-3.5 text-nordic-400" />
-          {{ passage.source }}
-        </span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span
+            v-if="!practiceMode"
+            class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-1 rounded-md bg-nordic-100 text-nordic-700 border border-nordic-200"
+          >
+            <BookOpen class="w-3.5 h-3.5 text-nordic-400" />
+            {{ passage.source }}
+          </span>
+          <button
+            v-if="!practiceMode"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-nordic-900 hover:bg-cobalt text-white font-semibold text-xs transition shadow-xs"
+            @click="startPractice"
+          >
+            <Sparkles class="w-4 h-4" />
+            Practice word families
+          </button>
+          <span
+            v-else
+            class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-1 rounded-md bg-cobalt-subtle text-cobalt-dark border border-cobalt/20"
+          >
+            <Sparkles class="w-3.5 h-3.5" />
+            Word family drill
+          </span>
+        </div>
       </div>
 
-      <label class="flex flex-col sm:flex-row sm:items-center gap-2">
-        <span class="text-[11px] font-semibold tracking-wider uppercase text-nordic-400">
-          Choose exercise
-        </span>
-        <select
-          v-model="selectedId"
-          class="w-full sm:w-auto sm:min-w-[22rem] rounded-xl border border-nordic-200 bg-white px-3 py-2 text-sm font-semibold text-nordic-800 focus:outline-none focus:ring-1 focus:ring-cobalt focus:border-cobalt"
-          @change="reset"
+      <template v-if="!practiceMode">
+        <label class="flex flex-col sm:flex-row sm:items-center gap-2">
+          <span class="text-[11px] font-semibold tracking-wider uppercase text-nordic-400">
+            Choose exercise
+          </span>
+          <select
+            v-model="selectedId"
+            class="w-full sm:w-auto sm:min-w-[22rem] rounded-xl border border-nordic-200 bg-white px-3 py-2 text-sm font-semibold text-nordic-800 focus:outline-none focus:ring-1 focus:ring-cobalt focus:border-cobalt"
+            @change="reset"
+          >
+            <option v-for="item in passages" :key="item.id" :value="item.id">
+              {{ item.title }}
+            </option>
+          </select>
+        </label>
+
+        <p class="text-sm text-nordic-500 leading-relaxed">
+          {{ passage.instructions }}
+        </p>
+
+        <div
+          class="flex items-start gap-2 p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs"
         >
-          <option v-for="item in passages" :key="item.id" :value="item.id">
-            {{ item.title }}
-          </option>
-        </select>
-      </label>
-
-      <p class="text-sm text-nordic-500 leading-relaxed">
-        {{ passage.instructions }}
-      </p>
-
-      <div
-        class="flex items-start gap-2 p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs"
-      >
-        <Lightbulb class="w-4 h-4 shrink-0 mt-0.5 text-amber-600" />
-        <span>{{ passage.tip }}</span>
-      </div>
+          <Lightbulb class="w-4 h-4 shrink-0 mt-0.5 text-amber-600" />
+          <span>{{ passage.tip }}</span>
+        </div>
+      </template>
     </div>
 
     <!-- Passage -->
-    <div class="bg-white rounded-2xl border border-nordic-200 p-6 sm:p-8 shadow-xs space-y-5">
+    <div
+      v-if="!practiceMode"
+      class="bg-white rounded-2xl border border-nordic-200 p-6 sm:p-8 shadow-xs space-y-5"
+    >
       <h2 class="font-heading font-bold text-2xl sm:text-3xl text-nordic-900 text-center">
         {{ passage.title }}
       </h2>
@@ -228,6 +263,7 @@ function reset() {
 
     <!-- Submit bar -->
     <div
+      v-if="!practiceMode"
       class="bg-white rounded-2xl border border-nordic-200 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs"
     >
       <div>
@@ -259,7 +295,11 @@ function reset() {
     </div>
 
     <!-- Results -->
-    <div v-if="submitted && result" ref="resultEl" class="space-y-4">
+    <div
+      v-if="!practiceMode && submitted && result"
+      ref="resultEl"
+      class="space-y-4"
+    >
       <div class="bg-white rounded-2xl border border-nordic-200 p-6 sm:p-8 text-center space-y-2">
         <span class="text-xs font-semibold tracking-wider uppercase text-nordic-400">
           Result
@@ -337,5 +377,7 @@ function reset() {
         </div>
       </div>
     </div>
+
+    <WordFamilyPractice v-if="practiceMode" @back="leavePractice" />
   </div>
 </template>
