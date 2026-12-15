@@ -56,6 +56,17 @@ const emit = defineEmits(['set-mode'])
         >
           Word Formation
         </button>
+        <button
+          @click="emit('set-mode', 'options')"
+          :class="[
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
+            currentMode === 'options'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
+              : 'text-nordic-500 hover:text-nordic-900'
+          ]"
+        >
+          Options
+        </button>
       </nav>
 
     </div>
