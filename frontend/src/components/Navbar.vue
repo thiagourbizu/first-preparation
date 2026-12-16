@@ -67,6 +67,17 @@ const emit = defineEmits(['set-mode'])
         >
           Options
         </button>
+        <button
+          @click="emit('set-mode', 'open-cloze')"
+          :class="[
+            'shrink-0 px-3.5 py-1.5 rounded-lg transition-all',
+            currentMode === 'open-cloze'
+              ? 'bg-white text-nordic-900 shadow-sm font-bold'
+              : 'text-nordic-500 hover:text-nordic-900'
+          ]"
+        >
+          Open Cloze
+        </button>
       </nav>
 
     </div>
