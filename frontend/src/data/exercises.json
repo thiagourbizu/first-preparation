@@ -9801,15 +9801,15 @@
     "page_identifier": "Flo-Joe - Two Changes",
     "page": 1,
     "exercise_number": 3,
-    "sentence_given": "(Reported speech + verb change)",
-    "keyword": "'I DON'T SHARE YOUR VIEWS ON POLITICS' HE SAID.",
-    "incomplete_phrase": "AGREE ...",
+    "sentence_given": "'I DON'T SHARE YOUR VIEWS ON POLITICS' HE SAID.",
+    "keyword": "AGREE",
+    "incomplete_phrase": "... my views on politics.",
     "correct_answer": "he did not agree with",
     "acceptable_answers": [
       "he didn't agree with",
       "he did not agree with"
     ],
-    "explanation": "",
+    "explanation": "(Reported speech + verb change)",
     "is_locked": false,
     "verified": true
   },
