@@ -1,4 +1,8 @@
-import { optionsExercises } from '../data/options.js';
+import { optionsCollections, optionsExercises } from '../data/options.js';
+
+export function getOptionsCollections() {
+  return optionsCollections;
+}
 
 export function getOptionsExercises() {
   return optionsExercises;

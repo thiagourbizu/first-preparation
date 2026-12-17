@@ -5,6 +5,7 @@ import { optionsExercises } from '../data/options.js';
 import {
   normalizeOptionsAnswer,
   checkOptionsAnswer,
+  getOptionsCollections,
   getOptionsExercise,
   getOptionsExercises,
   scoreOptionsExercise,
@@ -200,6 +201,18 @@ const EXPECTED_EXERCISES = [
   { pdfPage: 7, title: 'Memory', id: 'options2-test-4-part-1-memory', gaps: 8 },
 ];
 
+const WEB_EXERCISES = [
+  ['extra-englishrevealed-the-netherlands', 'The Netherlands', 'EnglishRevealed · Multiple Choice Cloze 1'],
+  ['extra-englishrevealed-the-story-of-gold', 'The Story of Gold', 'EnglishRevealed · Multiple Choice Cloze 2'],
+  ['extra-englishrevealed-tourism', 'Tourism', 'EnglishRevealed · Multiple Choice Cloze 3'],
+  ['extra-englishrevealed-keeping-kitten-healthy', 'Keeping Kitten Healthy', 'EnglishRevealed · Multiple Choice Cloze 4'],
+  ['extra-englishrevealed-the-giant-panda', 'The Giant Panda', 'EnglishRevealed · Multiple Choice Cloze 5'],
+  ['extra-flo-joe-what-is-genealogy', 'What is Genealogy', 'Flo-Joe · Multiple Choice Cloze'],
+  ['extra-flo-joe-no-more-classes', 'No More Classes', 'Flo-Joe · Multiple Choice Cloze'],
+  ['extra-flo-joe-write-the-perfect-crime-novel', 'Write the Perfect Crime Novel', 'Flo-Joe · Multiple Choice Cloze'],
+  ['extra-flo-joe-environmental-concerns', 'Environmental Concerns', 'Flo-Joe · Multiple Choice Cloze'],
+];
+
 const EXPECTED_ANSWER_KEYS = {
   'test-1-part-1-messages-from-the-stone-age': 'DADABCBD',
   'test-2-part-1-where-to-go-whale-watching': 'DAABDCAC',
@@ -223,11 +236,20 @@ const EXPECTED_ANSWER_KEYS = {
   'options2-test-2-part-1-home-and-abroad': 'BDDADBAC',
   'options2-test-3-part-1-new-words-for-a-dictionary': 'BDBACDBC',
   'options2-test-4-part-1-memory': 'BDADDCBB',
+  'extra-englishrevealed-the-netherlands': 'DDCBACDA',
+  'extra-englishrevealed-the-story-of-gold': 'CADBCACB',
+  'extra-englishrevealed-tourism': 'BDBACADC',
+  'extra-englishrevealed-keeping-kitten-healthy': 'BCAADCAB',
+  'extra-englishrevealed-the-giant-panda': 'BCCADABC',
+  'extra-flo-joe-what-is-genealogy': 'BCBDCADB',
+  'extra-flo-joe-no-more-classes': 'BDCDBDAA',
+  'extra-flo-joe-write-the-perfect-crime-novel': 'BBDCBDCB',
+  'extra-flo-joe-environmental-concerns': 'CCBCBDDA',
 };
 
-test('contains all 22 Options exercises in display order', () => {
-  assert.equal(optionsExercises.length, 22);
-  assert.equal(new Set(optionsExercises.map((item) => item.id)).size, 22);
+test('contains all 31 Options exercises in display order', () => {
+  assert.equal(optionsExercises.length, 31);
+  assert.equal(new Set(optionsExercises.map((item) => item.id)).size, 31);
 
   for (const [index, expected] of EXPECTED_EXERCISES.entries()) {
     const item = optionsExercises[index];
@@ -239,8 +261,38 @@ test('contains all 22 Options exercises in display order', () => {
   }
 });
 
+test('web exercises follow the existing 22 exercises with their sources', () => {
+  const web = optionsExercises.slice(22);
+  assert.equal(web.length, WEB_EXERCISES.length);
+
+  for (const [index, [id, title, source]] of WEB_EXERCISES.entries()) {
+    const item = web[index];
+    assert.equal(item.id, id);
+    assert.equal(item.title, title);
+    assert.equal(item.source, source);
+    assert.equal(item.collection, 'extra');
+    assert.equal(item.part, 1);
+    assert.equal(item.gaps.length, 8);
+  }
+});
+
+test('groups exercises into the class book and one combined extra collection', () => {
+  assert.deepEqual(getOptionsCollections(), [
+    { id: 'class-book', label: 'Class book' },
+    { id: 'extra', label: 'Extra practice' },
+  ]);
+  assert.equal(
+    optionsExercises.filter((item) => item.collection === 'class-book').length,
+    18,
+  );
+  assert.equal(
+    optionsExercises.filter((item) => item.collection === 'extra').length,
+    13,
+  );
+});
+
 test('Book 2 exercises keep their source pages and printed pages', () => {
-  const book2 = optionsExercises.slice(18);
+  const book2 = optionsExercises.slice(18, 22);
   assert.deepEqual(
     book2.map((item) => [item.id, item.source, item.pdfPage, item.printedPage]),
     [
@@ -252,12 +304,14 @@ test('Book 2 exercises keep their source pages and printed pages', () => {
   );
 });
 
-test('every exercise has a complete example, options, explanations, and placeholders', () => {
+test('every exercise has options, explanations, and placeholders', () => {
   for (const item of optionsExercises) {
-    assert.equal(item.example.number, 0, `${item.id} example number`);
-    assert.deepEqual(Object.keys(item.example.options), OPTION_KEYS, `${item.id} example options`);
-    assert.ok(OPTION_KEYS.includes(item.example.answer), `${item.id} example answer`);
-    assert.ok(item.example.options[item.example.answer], `${item.id} example answer word`);
+    if (item.example) {
+      assert.equal(item.example.number, 0, `${item.id} example number`);
+      assert.deepEqual(Object.keys(item.example.options), OPTION_KEYS, `${item.id} example options`);
+      assert.ok(OPTION_KEYS.includes(item.example.answer), `${item.id} example answer`);
+      assert.ok(item.example.options[item.example.answer], `${item.id} example answer word`);
+    }
 
     assert.ok(item.instructions.length > 0, `${item.id} instructions`);
     assert.ok(
@@ -267,7 +321,9 @@ test('every exercise has a complete example, options, explanations, and placehol
     assert.ok(item.paragraphs.length > 0, `${item.id} paragraphs`);
 
     const passageText = item.paragraphs.join(' ');
-    const expectedPlaceholders = [0, ...item.gaps.map((entry) => entry.number)];
+    const expectedPlaceholders = item.example
+      ? [0, ...item.gaps.map((entry) => entry.number)]
+      : item.gaps.map((entry) => entry.number);
     const actualPlaceholders = [...passageText.matchAll(/\[\[(\d+)\]\]/g)].map((match) =>
       Number(match[1]),
     );
@@ -289,6 +345,16 @@ test('every exercise has a complete example, options, explanations, and placehol
       );
     }
   }
+});
+
+test('EnglishRevealed exercises omit the example while Flo-Joe exercises include it', () => {
+  const englishRevealed = optionsExercises.filter((item) => item.source.startsWith('EnglishRevealed'));
+  const floJoe = optionsExercises.filter((item) => item.source.startsWith('Flo-Joe'));
+
+  assert.equal(englishRevealed.length, 5);
+  assert.ok(englishRevealed.every((item) => item.example === undefined));
+  assert.equal(floJoe.length, 4);
+  assert.ok(floJoe.every((item) => item.example?.number === 0));
 });
 
 test('exercise answer keys match the independently solved answers', () => {
