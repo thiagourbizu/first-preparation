@@ -283,23 +283,23 @@ test('groups exercises into the class book and one combined extra collection', (
   ]);
   assert.equal(
     optionsExercises.filter((item) => item.collection === 'class-book').length,
-    18,
+    22,
   );
   assert.equal(
     optionsExercises.filter((item) => item.collection === 'extra').length,
-    13,
+    9,
   );
 });
 
 test('Book 2 exercises keep their source pages and printed pages', () => {
   const book2 = optionsExercises.slice(18, 22);
   assert.deepEqual(
-    book2.map((item) => [item.id, item.source, item.pdfPage, item.printedPage]),
+    book2.map((item) => [item.id, item.source, item.pdfPage, item.printedPage, item.collection]),
     [
-      ['options2-test-1-part-1-why-we-need-to-play', 'Book 2 · Test 1 · Part 1', 1, 6],
-      ['options2-test-2-part-1-home-and-abroad', 'Book 2 · Test 2 · Part 1', 3, 30],
-      ['options2-test-3-part-1-new-words-for-a-dictionary', 'Book 2 · Test 3 · Part 1', 5, 52],
-      ['options2-test-4-part-1-memory', 'Book 2 · Test 4 · Part 1', 7, 74],
+      ['options2-test-1-part-1-why-we-need-to-play', 'Book 2 · Test 1 · Part 1', 1, 6, 'class-book'],
+      ['options2-test-2-part-1-home-and-abroad', 'Book 2 · Test 2 · Part 1', 3, 30, 'class-book'],
+      ['options2-test-3-part-1-new-words-for-a-dictionary', 'Book 2 · Test 3 · Part 1', 5, 52, 'class-book'],
+      ['options2-test-4-part-1-memory', 'Book 2 · Test 4 · Part 1', 7, 74, 'class-book'],
     ],
   );
 });

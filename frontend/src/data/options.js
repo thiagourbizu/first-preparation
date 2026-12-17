@@ -19,6 +19,6 @@ export const optionsExercises = [
   ...withCollection(optionsTestExercises2, 'class-book'),
   ...withCollection(optionsPracticeExercises1, 'class-book'),
   ...withCollection(optionsPracticeExercises2, 'class-book'),
-  ...withCollection(optionsBook2Exercises, 'extra'),
+  ...withCollection(optionsBook2Exercises, 'class-book'),
   ...withCollection(optionsWebExercises, 'extra'),
 ];
