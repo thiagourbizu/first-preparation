@@ -2,10 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import { wordFormationPassages } from '../data/wordFormation.js';
+import { normalizeWordFormationAnswer } from './wordFormation.js';
 import {
+  buildRandomWordFamilyQuestions,
   buildWordFamilyQuestion,
   checkWordFamilyAnswers,
   getWordFamilyPracticePool,
+  getWordFamilyQuestion,
+  loadWordFamilyProgress,
+  recordWordFamilyResult,
+  saveWordFamilyProgress,
+  WORD_FAMILY_PROGRESS_STORAGE_KEY,
 } from './wordFamilyPractice.js';
 
 const pool = getWordFamilyPracticePool();
@@ -175,4 +182,154 @@ test('checkWordFamilyAnswers pads missing answers as blanks', () => {
     [false, true, true],
   );
   assert.equal(result.score, 1);
+});
+
+test('pool includes every practice form from every word formation passage', () => {
+  for (const passage of wordFormationPassages) {
+    for (const gap of passage.gaps || []) {
+      const forms = (gap.family || [])
+        .map(normalizeWordFormationAnswer)
+        .filter(Boolean);
+      if (!gap.root || forms.length < 2) continue;
+
+      const entry = family(gap.root);
+      assert.ok(entry, `${gap.root} is missing from the practice pool`);
+
+      for (const form of forms) {
+        assert.ok(
+          entry.targets.some((item) => item.accepted.includes(form)),
+          `${gap.root} is missing accepted form ${form}`,
+        );
+      }
+    }
+  }
+});
+
+test('getWordFamilyQuestion selects the requested family by root', () => {
+  const question = getWordFamilyQuestion(pool, ' marvel ');
+
+  assert.equal(question.root, 'MARVEL');
+  assert.equal(question.total, 3);
+  assert.deepEqual(question.targets, family('MARVEL').targets);
+  assert.equal(getWordFamilyQuestion(pool, 'NOT_A_FAMILY'), null);
+  assert.equal(getWordFamilyQuestion([], 'MARVEL'), null);
+});
+
+test('buildRandomWordFamilyQuestions returns ten unique valid family questions', () => {
+  const originalOrder = pool.map((entry) => entry.root);
+  const questions = buildRandomWordFamilyQuestions(pool, 10, () => 0);
+
+  assert.equal(questions.length, 10);
+  assert.equal(new Set(questions.map((entry) => entry.root)).size, 10);
+
+  for (const question of questions) {
+    assert.ok(question.total >= 2);
+    assert.equal(question.targets.length, question.total);
+    assert.deepEqual(question.targets, family(question.root).targets);
+  }
+
+  assert.deepEqual(
+    pool.map((entry) => entry.root),
+    originalOrder,
+  );
+  assert.equal(buildRandomWordFamilyQuestions(pool, 0).length, 0);
+  assert.equal(
+    buildRandomWordFamilyQuestions(pool, 999, () => 0).length,
+    pool.length,
+  );
+});
+
+function createMemoryStorage() {
+  const values = new Map();
+
+  return {
+    getItem(key) {
+      return values.has(key) ? values.get(key) : null;
+    },
+    setItem(key, value) {
+      values.set(key, String(value));
+    },
+  };
+}
+
+test('loadWordFamilyProgress returns empty progress for missing or invalid data', () => {
+  assert.deepEqual(loadWordFamilyProgress(createMemoryStorage()), {
+    version: 1,
+    families: {},
+  });
+
+  const broken = createMemoryStorage();
+  broken.setItem(WORD_FAMILY_PROGRESS_STORAGE_KEY, '{not json');
+
+  assert.deepEqual(loadWordFamilyProgress(broken), {
+    version: 1,
+    families: {},
+  });
+});
+
+test('recordWordFamilyResult tracks attempts, last score and missed answers', () => {
+  const question = buildWordFamilyQuestion([family('MARVEL')], () => 0);
+  const failed = checkWordFamilyAnswers(question, ['marvel', 'wrong', '']);
+  const first = recordWordFamilyResult(
+    { version: 1, families: {} },
+    question,
+    failed,
+    1000,
+  );
+
+  assert.deepEqual(first.families.MARVEL, {
+    attempts: 1,
+    lastScore: 1,
+    lastTotal: 3,
+    lastMissed: failed.entries
+      .filter((entry) => !entry.correct)
+      .map((entry) => entry.answer),
+    lastPracticedAt: 1000,
+  });
+
+  const passed = checkWordFamilyAnswers(question, [
+    'marvel',
+    'marvellous',
+    'marvelously',
+  ]);
+  const second = recordWordFamilyResult(first, question, passed, 2000);
+
+  assert.deepEqual(second.families.MARVEL, {
+    attempts: 2,
+    lastScore: 3,
+    lastTotal: 3,
+    lastMissed: [],
+    lastPracticedAt: 2000,
+  });
+  assert.deepEqual(first.families.MARVEL.lastMissed.length, 2);
+});
+
+test('saveWordFamilyProgress round-trips through storage and tolerates failures', () => {
+  const storage = createMemoryStorage();
+  const question = buildWordFamilyQuestion([family('MARVEL')], () => 0);
+  const result = checkWordFamilyAnswers(question, ['marvel']);
+  const saved = recordWordFamilyResult(
+    { version: 1, families: {} },
+    question,
+    result,
+    123,
+  );
+
+  saveWordFamilyProgress(saved, storage);
+  assert.deepEqual(loadWordFamilyProgress(storage), saved);
+
+  const throwingStorage = {
+    getItem() {
+      throw new Error('storage disabled');
+    },
+    setItem() {
+      throw new Error('storage disabled');
+    },
+  };
+
+  assert.deepEqual(loadWordFamilyProgress(throwingStorage), {
+    version: 1,
+    families: {},
+  });
+  assert.deepEqual(saveWordFamilyProgress(saved, throwingStorage), saved);
 });
