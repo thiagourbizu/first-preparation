@@ -1,0 +1,588 @@
+import { g } from './optionsHelpers.js';
+
+export const optionsWebExercises = [
+  {
+    id: 'extra-englishrevealed-the-netherlands',
+    title: 'The Netherlands',
+    source: 'EnglishRevealed · Multiple Choice Cloze 1',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.',
+    ],
+    paragraphs: [
+      "Welcome to the Netherlands, a small country that only extends, at its broadest, 312 km north to south, and 264 km east to west - [[1]] the land area slightly increases each year as a [[2]] of continuous land reclamation and drainage. With a lot of heart and much to offer, 'Holland,' as it is [[3]] known to most of us abroad - a name stemming [[4]] its once most prominent provinces - has more going on per kilometre than most countries, and more English-speaking natives.",
+      "You'll be impressed by its [[5]] cities and charmed by its countryside and villages, full of contrasts. From the exciting variety [[6]] offer, you could choose a romantic canal boat tour in Amsterdam, a Royal Tour by coach in The Hague, or a hydrofoil tour around the biggest harbour in the world - Rotterdam. In season, you could visit the dazzling bulb fields, enjoy a full day on a boat, or take a bike tour through the pancake-flat countryside spiced with windmills.",
+      "The possibilities are countless, and the nationwide tourist office is on hand to give you information and [[7]] reservations. You'll have really [[8]] language problems here, as the Dutch are real linguists and English is spoken here almost universally.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'so', B: 'despite', C: 'in spite of', D: 'although' },
+        'D',
+        "'Although' introduces a contrast and is followed by a subject and verb: 'although the land area increases'. 'Despite' and 'in spite of' are followed by a noun or -ing form, and 'so' expresses a result.",
+      ),
+      g(
+        2,
+        { A: 'whole', B: 'consequently', C: 'rule', D: 'result' },
+        'D',
+        "'As a result of' is the fixed phrase meaning 'due to'. The other words do not form the phrase 'as a ... of'.",
+      ),
+      g(
+        3,
+        { A: 'regularly', B: 'occasionally', C: 'commonly', D: 'unusually' },
+        'C',
+        "'Commonly known' means widely known or known by most people. The other adverbs do not fit the meaning of the sentence.",
+      ),
+      g(
+        4,
+        { A: 'in', B: 'from', C: 'on', D: 'of' },
+        'B',
+        "'Stem from' means to come from or be caused by: the name stems from its provinces. 'Stem in/on/of' do not form the phrasal verb.",
+      ),
+      g(
+        5,
+        { A: 'historic', B: 'historical', C: 'historically', D: 'historian' },
+        'A',
+        "'Historic cities' are cities important in history. 'Historical' describes anything relating to the past, and the other forms do not fit before the noun 'cities'.",
+      ),
+      g(
+        6,
+        { A: 'at', B: 'in', C: 'on', D: 'for' },
+        'C',
+        "'On offer' is the fixed phrase meaning available or for sale: 'the exciting variety on offer'.",
+      ),
+      g(
+        7,
+        { A: 'sit', B: 'catch', C: 'do', D: 'make' },
+        'D',
+        "'Make reservations' is the standard collocation. 'Sit', 'catch' and 'do' do not collocate with 'reservations'.",
+      ),
+      g(
+        8,
+        { A: 'few', B: 'a few', C: 'little', D: 'a little' },
+        'A',
+        "'Few' means 'not many' and is used with countable nouns: 'few language problems'. 'A few' means 'some'; 'little' and 'a little' are used with uncountable nouns.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-englishrevealed-the-story-of-gold',
+    title: 'The Story of Gold',
+    source: 'EnglishRevealed · Multiple Choice Cloze 2',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.',
+    ],
+    paragraphs: [
+      "The story of gold is an adventure that involves kings, queens, pirates, explorers, conquerors, and the native peoples they conquered. Throughout history, gold has woven a magic spell over those it touched. Gold is beautiful and rare; a soft, shiny metal that can be moulded into many [[1]]. It has been used for money, jewellery, and to decorate significant buildings such [[2]] palaces and places of worship. [[3]] the precious metal was discovered, prospectors rushed to mine it, starting new cities and countries as they went. Gold and the people who love it have helped shape the world we live [[4]] today.",
+      "Gold is one of many elements, or substances that cannot be changed by normal chemical means, that are found in the Earth's crust. Gold has a warm, sunny colour and [[5]] it does not react [[6]] air, water, and most chemicals, its shine never fades. In its natural [[7]], gold is soft and easily shaped. When heated to 1,062 °C it melts and can be poured into moulds to form coins, gold bars, and other objects. Stories have been told, movies [[8]], and legends born about the discovery of the world's large gold deposits. It is a saga of dreams, greed, ambition and exploration.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'formats', B: 'outlines', C: 'shapes', D: 'lines' },
+        'C',
+        "'Moulded into shapes' means formed into different shapes. 'Formats' refers to arrangements of data or media, and 'outlines' and 'lines' do not fit the idea of moulding metal.",
+      ),
+      g(
+        2,
+        { A: 'as', B: 'like', C: 'many', D: 'to' },
+        'A',
+        "'Such as' introduces examples: 'buildings such as palaces'. 'Such like' is not standard English.",
+      ),
+      g(
+        3,
+        { A: 'Whoever', B: 'However', C: 'Forever', D: 'Wherever' },
+        'D',
+        "'Wherever' means 'in any place that': wherever the metal was discovered. 'Whoever' refers to people, 'However' to manner or degree, and 'Forever' to time.",
+      ),
+      g(
+        4,
+        { A: 'at', B: 'in', C: 'for', D: 'on' },
+        'B',
+        "'The world we live in' is the correct phrase. 'Live at/for/on' do not fit the idea of living in a place.",
+      ),
+      g(
+        5,
+        { A: 'yet', B: 'despite', C: 'because', D: 'so' },
+        'C',
+        "'Because' introduces the reason why its shine never fades: it does not react with air or water. 'Despite' would need a noun, and 'yet' and 'so' do not express the cause.",
+      ),
+      g(
+        6,
+        { A: 'with', B: 'in', C: 'of', D: 'at' },
+        'A',
+        "'React with' is the correct verb and preposition for a chemical reaction: 'does not react with air'.",
+      ),
+      g(
+        7,
+        { A: 'estate', B: 'stage', C: 'state', D: 'position' },
+        'C',
+        "'In its natural state' means in its natural condition. 'Estate', 'stage' and 'position' do not fit the phrase.",
+      ),
+      g(
+        8,
+        { A: 'done', B: 'made', C: 'composed', D: 'built' },
+        'B',
+        "'Make a movie' is the standard collocation: 'movies made'. 'Done', 'composed' and 'built' do not collocate with 'movies' in this sense.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-englishrevealed-tourism',
+    title: 'Tourism',
+    source: 'EnglishRevealed · Multiple Choice Cloze 3',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.',
+    ],
+    paragraphs: [
+      "Tourism is one of the world's largest and fastest-growing industries. It contributes over £50 billion to the economy annually, with over £12 billion from overseas visitors. Nearly 25 million overseas visitors [[1]] Britain each year. Tourism is one of the largest employment [[2]] in the UK, too. It employs over 1.7 million people, which is more than in the construction or healthcare industries. Around 20% of all new [[3]] are in this industry.",
+      "These figures are pretty impressive, but how do they translate [[4]] job possibilities for you? This industry welcomes individuals from diverse educational [[5]], possessing a wide array of personal attributes, interests, and career aspirations. A tourist is really a traveller - someone who [[6]] a journey, usually for recreation, [[7]] a holiday or sightseeing. [[8]], tourism at its very simplest refers to the industry that provides travel and entertainment facilities for people away from their own homes.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'come from', B: 'come to', C: 'come away with', D: 'come down to' },
+        'B',
+        "'Come to Britain' means arrive in Britain. 'Come from' indicates origin, 'come away with' means leave with something, and 'come down to' means be reduced to.",
+      ),
+      g(
+        2,
+        { A: 'zones', B: 'sections', C: 'districts', D: 'sectors' },
+        'D',
+        "'Employment sectors' are industries or areas of the economy. 'Zones', 'sections' and 'districts' refer to areas of land or parts of an object, not industries.",
+      ),
+      g(
+        3,
+        { A: 'works', B: 'jobs', C: 'employments', D: 'vocations' },
+        'B',
+        "'New jobs' is the natural countable phrase. 'Works' is not used for positions, 'employments' is uncountable, and 'vocations' means a strong feeling of suitability for a career.",
+      ),
+      g(
+        4,
+        { A: 'into', B: 'from', C: 'for', D: 'at' },
+        'A',
+        "'Translate into' means change into a different form: how do they translate into job possibilities? 'Translate from' indicates the original language.",
+      ),
+      g(
+        5,
+        { A: 'surroundings', B: 'traditions', C: 'backgrounds', D: 'settings' },
+        'C',
+        "'Educational backgrounds' means people's education and experience. 'Surroundings' and 'settings' refer to places, and 'traditions' does not collocate with 'educational' here.",
+      ),
+      g(
+        6,
+        { A: 'makes', B: 'does', C: 'performs', D: 'breaks' },
+        'A',
+        "'Make a journey' is the standard collocation. 'Do', 'perform' and 'break' do not collocate with 'journey' in this sense.",
+      ),
+      g(
+        7,
+        { A: 'as', B: 'such', C: 'so', D: 'like' },
+        'D',
+        "'Like' introduces examples: 'usually for recreation, like a holiday or sightseeing'. 'Such' would need 'as', and 'as' and 'so' do not fit the example pattern.",
+      ),
+      g(
+        8,
+        { A: 'Although', B: 'Despite', C: 'Therefore', D: 'Because' },
+        'C',
+        "'Therefore' introduces a logical conclusion or summary. 'Although', 'Despite' and 'Because' need a clause or noun that this sentence does not provide.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-englishrevealed-keeping-kitten-healthy',
+    title: 'Keeping Kitten Healthy',
+    source: 'EnglishRevealed · Multiple Choice Cloze 4',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.',
+    ],
+    paragraphs: [
+      "A healthy kitten doesn't just happen. As the [[1]], you need to be proactive because your kitty can't [[2]] you when she feels sick. You should start as [[3]] as you bring her home - maybe even before. Take the kitten to get checked [[4]] within the first week [[5]] home, or before you bring her home if you have other cats. You need to secretly watch when your kitten poops and pees, feel for lumps and bumps [[6]] her monthly exam, and watch for signs she's just under the [[7]]. Take her to the vet annually and keep her current on her vaccinations. One of the most important decisions you can [[8]] about your kitten's future is whether to have him (or her) fixed. Just a simple snip as early as eight weeks old can mean the difference between your boy cat peeing on the wall or properly in the litter box.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'landlord', B: 'owner', C: 'head', D: 'lender' },
+        'B',
+        "'Owner' is the person who owns the kitten. 'Landlord' rents out property, 'head' is a leader, and 'lender' gives money.",
+      ),
+      g(
+        2,
+        { A: 'say', B: 'talk', C: 'tell', D: 'speak' },
+        'C',
+        "'Tell you' needs a personal object: 'can't tell you when she feels sick'. 'Say' does not take a person directly, 'talk' needs 'to', and 'speak' is more formal and does not fit this pattern.",
+      ),
+      g(
+        3,
+        { A: 'soon', B: 'far', C: 'clear', D: 'well' },
+        'A',
+        "'As soon as' is the fixed phrase meaning immediately after: 'as soon as you bring her home'.",
+      ),
+      g(
+        4,
+        { A: 'out', B: 'down', C: 'in', D: 'off' },
+        'A',
+        "'Checked out' means examined by a vet. 'Checked down', 'checked in' and 'checked off' do not fit the meaning.",
+      ),
+      g(
+        5,
+        { A: 'in', B: 'on', C: 'for', D: 'at' },
+        'D',
+        "'At home' is the correct phrase: 'the first week at home'. 'In home', 'on home' and 'for home' are not standard here.",
+      ),
+      g(
+        6,
+        { A: 'when', B: 'through', C: 'during', D: 'while' },
+        'C',
+        "'During her monthly exam' means throughout the exam period. 'When' and 'while' need a clause, and 'through' does not fit the phrase.",
+      ),
+      g(
+        7,
+        { A: 'weather', B: 'bridge', C: 'covers', D: 'flood' },
+        'A',
+        "'Under the weather' is the idiom for feeling slightly ill or not as healthy as usual.",
+      ),
+      g(
+        8,
+        { A: 'do', B: 'make', C: 'create', D: 'cause' },
+        'B',
+        "'Make a decision' is the standard collocation. 'Do', 'create' and 'cause' do not collocate with 'decision'.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-englishrevealed-the-giant-panda',
+    title: 'The Giant Panda',
+    source: 'EnglishRevealed · Multiple Choice Cloze 5',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.',
+    ],
+    paragraphs: [
+      "The giant panda is a beloved animal in China. It is regarded [[1]] a national [[2]]. It is found primarily in the southwestern Chinese provinces of Sichuan, Shaanxi, and Gansu. The giant panda is part of the bear family. It has a white coat with black patches around its eyes and on its ears, arms, and legs. Adult pandas can be 5 feet (1.5 meters) long and weigh [[3]] to 330 pounds (150 kilograms). The giant panda leads a [[4]] life, except during the mating season. It lives in bamboo forests [[5]] the mountains. It can climb trees but lives mainly on the ground. [[6]] most bears, the giant panda does not hibernate. It moves to low-lying areas during the winter in search [[7]] warmer temperatures. The giant panda has a mainly [[8]] diet, eating mostly bamboo shoots and leaves. It also eats insects and small rodents. Giant panda breeding groups are small and isolated from one another.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'like', B: 'as', C: 'to', D: 'that' },
+        'B',
+        "'Regarded as' is the correct verb and preposition: 'it is regarded as a national treasure'. 'Regarded like', 'regarded to' and 'regarded that' are not standard.",
+      ),
+      g(
+        2,
+        { A: 'fortune', B: 'value', C: 'treasure', D: 'prize' },
+        'C',
+        "'National treasure' is the fixed collocation for something valued as part of a nation's heritage. 'Fortune', 'value' and 'prize' do not form it.",
+      ),
+      g(
+        3,
+        { A: 'down', B: 'on', C: 'up', D: 'off' },
+        'C',
+        "'Up to' means as much as: 'weigh up to 330 pounds'. 'Down', 'on' and 'off' do not express a maximum amount here.",
+      ),
+      g(
+        4,
+        { A: 'solitary', B: 'alone', C: 'friendless', D: 'unsociable' },
+        'A',
+        "'A solitary life' means a life without companions. 'Alone' is not used before 'life' in this way, while 'friendless' and 'unsociable' suggest negative human qualities.",
+      ),
+      g(
+        5,
+        { A: 'on', B: 'at', C: 'under', D: 'in' },
+        'D',
+        "'In the mountains' is the correct phrase for an area surrounded by mountains. 'On', 'at' and 'under' do not fit the geographical location.",
+      ),
+      g(
+        6,
+        { A: 'Unlike', B: 'But', C: 'Owing', D: 'Unlikely' },
+        'A',
+        "'Unlike most bears' introduces a contrast: the panda is different from most bears. 'Unlikely' is an adjective/adverb form, and 'But' and 'Owing' do not fit the structure.",
+      ),
+      g(
+        7,
+        { A: 'to', B: 'of', C: 'for', D: 'with' },
+        'B',
+        "'In search of' is the fixed phrase meaning looking for: 'in search of warmer temperatures'.",
+      ),
+      g(
+        8,
+        { A: 'vegetable', B: 'vegetate', C: 'vegetarian', D: 'vegetation' },
+        'C',
+        "'A vegetarian diet' means a diet consisting of plants and no meat. 'Vegetable' is a noun, 'vegetate' is a verb, and 'vegetation' means plants in general.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-flo-joe-what-is-genealogy',
+    title: 'What is Genealogy',
+    source: 'Flo-Joe · Multiple Choice Cloze',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap. There is an example at the beginning (0).',
+    ],
+    example: {
+      number: 0,
+      options: { A: 'band', B: 'set', C: 'series', D: 'branch' },
+      answer: 'D',
+    },
+    paragraphs: [
+      "Genealogy is a [[0]] of history. It concerns family history, [[1]] than the national or world history studied at school. It doesn't merely involve drawing a family tree, however - tracing your family history can also [[2]] in learning about your roots and identity. The Internet enables millions of people worldwide to [[3]] information about their family history, without great [[4]].",
+      "People who research their family history often [[5]] that it's a fascinating hobby which [[6]] a lot about where they come from and whether they have famous ancestors. According to a survey involving 900 people who had researched their family history, the chances of discovering a celebrity in your past are one in ten. The survey also concluded that the [[7]] back you follow your family line, the more likely you are to find a relation who was much wealthier than you are. However, the vast majority of people who [[8]] in the survey discovered they were better off than their ancestors.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'instead', B: 'rather', C: 'except', D: 'sooner' },
+        'B',
+        "'Rather than' is the correct comparative phrase: 'family history, rather than national or world history'. 'Rather than' is followed by a noun or -ing form.",
+      ),
+      g(
+        2,
+        { A: 'cause', B: 'mean', C: 'result', D: 'lead' },
+        'C',
+        "'Result in' means lead to: 'can also result in learning about your roots'. 'Cause', 'mean' and 'lead' do not form the phrase '... in learning'.",
+      ),
+      g(
+        3,
+        { A: 'accomplish', B: 'access', C: 'approach', D: 'admit' },
+        'B',
+        "'Access information' means get or use information. 'Accomplish', 'approach' and 'admit' do not collocate with 'information' here.",
+      ),
+      g(
+        4,
+        { A: 'fee', B: 'price', C: 'charge', D: 'expense' },
+        'D',
+        "'Without great expense' means without spending much money. 'Fee', 'price' and 'charge' refer to specific payments and do not fit the uncountable phrase.",
+      ),
+      g(
+        5,
+        { A: 'describe', B: 'define', C: 'remark', D: 'regard' },
+        'C',
+        "'Remark that' means say or comment that. 'Describe', 'define' and 'regard' do not fit the structure 'that it's a fascinating hobby'.",
+      ),
+      g(
+        6,
+        { A: 'reveals', B: 'opens', C: 'begins', D: 'arises' },
+        'A',
+        "'Reveals a lot about' means shows or makes known. 'Opens', 'begins' and 'arises' do not collocate with 'a lot about'.",
+      ),
+      g(
+        7,
+        { A: 'older', B: 'greater', C: 'higher', D: 'further' },
+        'D',
+        "'The further back you follow your family line' is the correct comparative phrase for distance into the past.",
+      ),
+      g(
+        8,
+        { A: 'attended', B: 'participated', C: 'included', D: 'associated' },
+        'B',
+        "'Participated in the survey' means took part in it. 'Attended', 'included' and 'associated' do not fit the structure '... in the survey'.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-flo-joe-no-more-classes',
+    title: 'No More Classes',
+    source: 'Flo-Joe · Multiple Choice Cloze',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap. There is an example at the beginning (0).',
+    ],
+    example: {
+      number: 0,
+      options: { A: 'with', B: 'for', C: 'at', D: 'in' },
+      answer: 'C',
+    },
+    paragraphs: [
+      "The use of computers has meant students can study language programmes [[0]] their own speed when and for how long they want. What's more, in the virtual classrooms of the future the student will [[1]] on their headset, and be transported into an imaginary school, choose their class, take the books they need off the shelf and [[2]] conversations with other computerised students. They might [[3]] choose to pay a visit to the supermarket or the train station, the bank or the restaurant. At the [[4]] of a button they would be transported to [[5]] realistic settings where they could practice their English, maybe getting a hand from a virtual English companion. All this perhaps, at the computer, from the comfort of their home: no [[6]] to catch the bus to college, or a plane to England. Exciting? Certainly, and an interesting alternative to traditional classroom lessons. But would it ever [[7]] the classroom? Hopefully not. Surely the need to relate to real people talking about real issues and generally learning a little more about others will always lead language learners to [[8]] at least a little of their time with real people.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'place', B: 'put', C: 'set', D: 'get' },
+        'B',
+        "'Put on their headset' is the correct phrasal verb. 'Place on', 'set on' and 'get on' do not fit the action of putting on a headset.",
+      ),
+      g(
+        2,
+        { A: 'take', B: 'do', C: 'catch', D: 'hold' },
+        'D',
+        "'Hold conversations' is the correct collocation. 'Take', 'do' and 'catch' do not collocate with 'conversations' here.",
+      ),
+      g(
+        3,
+        { A: 'although', B: 'preferably', C: 'instead', D: 'contrary' },
+        'C',
+        "'Instead' is the adverb meaning as an alternative. 'Although' and 'contrary' do not fit the sentence, and 'preferably' would mean if possible.",
+      ),
+      g(
+        4,
+        { A: 'force', B: 'hit', C: 'depress', D: 'push' },
+        'D',
+        "'At the push of a button' is the fixed phrase meaning by pressing one button. 'Force', 'hit' and 'depress' do not form it.",
+      ),
+      g(
+        5,
+        { A: 'so', B: 'such', C: 'like', D: 'alike' },
+        'B',
+        "'Such realistic settings' uses 'such' before an adjective and noun. 'So' needs a different pattern ('so realistic'), and 'like' and 'alike' do not fit.",
+      ),
+      g(
+        6,
+        { A: 'role', B: 'duty', C: 'obligation', D: 'need' },
+        'D',
+        "'No need to catch the bus' means it is not necessary to catch it. 'Role', 'duty' and 'obligation' do not fit the everyday context.",
+      ),
+      g(
+        7,
+        { A: 'replace', B: 'restore', C: 'succeed', D: 'recover' },
+        'A',
+        "'Replace the classroom' means take its place. 'Restore', 'succeed' and 'recover' do not fit the question 'would it ever ... the classroom?'.",
+      ),
+      g(
+        8,
+        { A: 'spend', B: 'make', C: 'have', D: 'do' },
+        'A',
+        "'Spend time with real people' is the standard collocation. 'Make', 'have' and 'do' do not collocate with 'time' in this sense.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-flo-joe-write-the-perfect-crime-novel',
+    title: 'Write the Perfect Crime Novel',
+    source: 'Flo-Joe · Multiple Choice Cloze',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap. There is an example at the beginning (0).',
+    ],
+    example: {
+      number: 0,
+      options: { A: 'say', B: 'tell', C: 'speak', D: 'announce' },
+      answer: 'B',
+    },
+    paragraphs: [
+      "Most people are born with the natural ability to [[0]] stories, but only a rare few have the determination to become professional authors, and even fewer have the joy of seeing their novels top the [[1]] of bestselling books. Some of the world's famous crime writers have achieved the [[2]] success of all. Who can deny the appeal of famous detectives like Sherlock Holmes, Miss Marple or Hercule Poirot? Even if you haven't read the [[3]] books you will have seen them in films or on the TV. If you have an ambition to become the next Agatha Christie what should you do? The best starting [[4]] is to read lots of examples of crime fiction written by good authors. You will need a notebook to carry around with you or, even better, some loose [[5]] of paper that you can [[6]] notes on and then file into a folder. After all, the most everyday situation - for example, watching a woman get [[7]] a train - may be the inspiration for your first bestseller. Like any good recipe you have to know the main [[8]] of a successful novel. These are: an original story, strong characters and a memorable setting.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'queue', B: 'list', C: 'row', D: 'line' },
+        'B',
+        "'Top the list of bestselling books' is the correct collocation. 'Queue', 'row' and 'line' do not fit 'top the ... of' in this context.",
+      ),
+      g(
+        2,
+        { A: 'largest', B: 'greatest', C: 'highest', D: 'prime' },
+        'B',
+        "'The greatest success of all' is the correct superlative. 'Largest', 'highest' and 'prime' do not collocate with 'success' here.",
+      ),
+      g(
+        3,
+        { A: 'first', B: 'initial', C: 'early', D: 'original' },
+        'D',
+        "'The original books' means the first books featuring the detectives, before the films or TV adaptations. 'First', 'initial' and 'early' do not fit the contrast with 'films or TV'.",
+      ),
+      g(
+        4,
+        { A: 'spot', B: 'tip', C: 'point', D: 'mark' },
+        'C',
+        "'The best starting point' is the correct phrase for a place to begin. 'Spot', 'tip' and 'mark' do not form it.",
+      ),
+      g(
+        5,
+        { A: 'strips', B: 'sheets', C: 'layers', D: 'pieces' },
+        'B',
+        "'Loose sheets of paper' is the standard collocation. 'Strips', 'layers' and 'pieces' do not fit the image of paper for notes.",
+      ),
+      g(
+        6,
+        { A: 'complete', B: 'do', C: 'fill', D: 'make' },
+        'D',
+        "'Make notes' is the standard collocation. 'Complete', 'do' and 'fill' do not collocate with 'notes' in this sense.",
+      ),
+      g(
+        7,
+        { A: 'out', B: 'down', C: 'off', D: 'from' },
+        'C',
+        "'Get off a train' means leave the train. 'Get out', 'get down' and 'get from' do not fit the phrasal verb here.",
+      ),
+      g(
+        8,
+        { A: 'parts', B: 'ingredients', C: 'pieces', D: 'sections' },
+        'B',
+        "'The main ingredients of a successful novel' continues the cooking metaphor from 'recipe'. 'Parts', 'pieces' and 'sections' do not fit the image.",
+      ),
+    ],
+  },
+  {
+    id: 'extra-flo-joe-environmental-concerns',
+    title: 'Environmental Concerns',
+    source: 'Flo-Joe · Multiple Choice Cloze',
+    part: 1,
+    instructions: [
+      'For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap. There is an example at the beginning (0).',
+    ],
+    example: {
+      number: 0,
+      options: { A: 'situation', B: 'place', C: 'position', D: 'site' },
+      answer: 'B',
+    },
+    paragraphs: [
+      "Earth is the only [[0]] we know of in the universe that can support human life. [[1]] human activities are making the planet less fit to live on. As the western world [[2]] on consuming two-thirds of the world's resources while half of the world's population do so [[3]] to stay alive we are rapidly destroying the very resource we have by which all people can survive and prosper. Everywhere fertile soil is [[4]] built on or washed into the sea. Renewable resources are exploited so much that they will never be able to recover completely. We discharge pollutants into the atmosphere without any thought of the consequences. As a [[5]] the planet's ability to support people is being reduced at the very time when rising human numbers and consumption are [[6]] increasingly heavy demands on it.",
+      "The Earth's natural resources are there for us to use. We need food, water, air, energy, medicines, warmth, shelter and minerals to [[7]] us fed, comfortable, healthy and active. If we are sensible in how we use the resources they will [[8]] indefinitely. But if we use them wastefully and excessively they will soon run out and everyone will suffer.",
+    ],
+    gaps: [
+      g(
+        1,
+        { A: 'Although', B: 'Still', C: 'Yet', D: 'Despite' },
+        'C',
+        "'Yet' introduces a contrasting fact at the start of the sentence. 'Although' and 'Despite' need a different clause structure, and 'Still' does not fit the contrast here.",
+      ),
+      g(
+        2,
+        { A: 'continues', B: 'repeats', C: 'carries', D: 'follows' },
+        'C',
+        "'Carry on doing' means continue doing: 'as the western world carries on consuming'. 'Continues' would need a different structure here, and 'repeats on' and 'follows on' do not fit.",
+      ),
+      g(
+        3,
+        { A: 'already', B: 'just', C: 'for', D: 'entirely' },
+        'B',
+        "'Just to stay alive' means only in order to survive. 'Already', 'for' and 'entirely' do not fit the meaning or the structure before 'to stay alive'.",
+      ),
+      g(
+        4,
+        { A: 'sooner', B: 'neither', C: 'either', D: 'rather' },
+        'C',
+        "'Either ... or' pairs with 'or washed into the sea': 'is either built on or washed into the sea'.",
+      ),
+      g(
+        5,
+        { A: 'development', B: 'result', C: 'reaction', D: 'product' },
+        'B',
+        "'As a result' introduces the consequence: the planet's ability to support people is being reduced. 'Development', 'reaction' and 'product' do not fit the phrase.",
+      ),
+      g(
+        6,
+        { A: 'doing', B: 'having', C: 'taking', D: 'making' },
+        'D',
+        "'Making increasingly heavy demands on' is the correct collocation. 'Doing', 'having' and 'taking' do not collocate with 'demands on'.",
+      ),
+      g(
+        7,
+        { A: 'hold', B: 'maintain', C: 'stay', D: 'keep' },
+        'D',
+        "'Keep us fed, comfortable, healthy and active' uses 'keep + object + adjective'. 'Hold', 'maintain' and 'stay' do not fit the structure.",
+      ),
+      g(
+        8,
+        { A: 'last', B: 'stand', C: 'go', D: 'remain' },
+        'A',
+        "'Last indefinitely' means continue to exist for an unlimited time. 'Stand', 'go' and 'remain' do not fit the meaning of resources lasting.",
+      ),
+    ],
+  },
+];

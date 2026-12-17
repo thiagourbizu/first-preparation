@@ -2,6 +2,7 @@
 import { computed, nextTick, reactive, ref } from 'vue';
 import { BookOpen, RotateCcw, X } from 'lucide-vue-next';
 import {
+  getOptionsCollections,
   getOptionsExercise,
   getOptionsExercises,
   scoreOptionsExercise,
@@ -9,10 +10,19 @@ import {
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
+const collections = getOptionsCollections();
 const exercises = getOptionsExercises();
 const selectedId = ref(exercises[0]?.id || '');
 const exercise = computed(
   () => getOptionsExercise(selectedId.value) || exercises[0],
+);
+const groupedExercises = computed(() =>
+  collections
+    .map((collection) => ({
+      ...collection,
+      exercises: exercises.filter((item) => item.collection === collection.id),
+    }))
+    .filter((group) => group.exercises.length > 0),
 );
 
 const answers = reactive({});
@@ -20,7 +30,7 @@ const submitted = ref(false);
 const result = ref(null);
 const resultEl = ref(null);
 
-const example = computed(() => exercise.value.example);
+const example = computed(() => exercise.value.example || null);
 
 const paragraphs = computed(() =>
   exercise.value.paragraphs.map((paragraph) =>
@@ -53,12 +63,14 @@ function entryFor(number) {
 }
 
 function gapBlankText(number) {
-  if (number === example.value.number) return example.value.answer;
+  if (example.value && number === example.value.number) {
+    return example.value.answer;
+  }
   return answers[number] || '.......';
 }
 
 function gapBlankClass(number) {
-  if (number === example.value.number) {
+  if (example.value && number === example.value.number) {
     return 'text-cobalt font-bold';
   }
   if (!answers[number]) {
@@ -135,9 +147,19 @@ function reset() {
           class="w-full sm:w-auto sm:min-w-[22rem] rounded-xl border border-nordic-200 bg-white px-3 py-2 text-sm font-semibold text-nordic-800 focus:outline-none focus:ring-1 focus:ring-cobalt focus:border-cobalt"
           @change="reset"
         >
-          <option v-for="item in exercises" :key="item.id" :value="item.id">
-            {{ item.title }}
-          </option>
+          <optgroup
+            v-for="group in groupedExercises"
+            :key="group.id"
+            :label="group.label"
+          >
+            <option
+              v-for="item in group.exercises"
+              :key="item.id"
+              :value="item.id"
+            >
+              {{ item.title }}
+            </option>
+          </optgroup>
         </select>
       </label>
 
@@ -166,7 +188,7 @@ function reset() {
           </div>
 
           <!-- Example -->
-          <div class="space-y-2">
+          <div v-if="example" class="space-y-2">
             <p class="font-heading font-bold text-sm text-nordic-900">
               Example:
             </p>
