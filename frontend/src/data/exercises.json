@@ -1655,10 +1655,10 @@
     "keyword": "SO",
     "incomplete_phrase": "She pretended to be ill ... to go to school.",
     "correct_answer": "so as not to have",
-    "acceptable_answers": [
-      "so as not to have",
-      "so she wouldnt have to"
-    ],
+      "acceptable_answers": [
+        "so as not to have",
+        "so she would not have"
+      ],
     "explanation": null,
     "is_locked": true,
     "verified": true
@@ -6988,11 +6988,10 @@
     "keyword": "REQUIRE",
     "incomplete_phrase": "Sandra said that she ... to help her with that.",
     "correct_answer": "would require both of us",
-    "acceptable_answers": [
-      "Would require both of us/us both",
-      "would require us both",
-      "would require both of us"
-    ],
+      "acceptable_answers": [
+        "would require us both",
+        "would require both of us"
+      ],
     "explanation": "Changing 'will' to 'would' in reported speech is a common thing that is done almost always, unlike switching to a different tense, which is more context-sensitive.",
     "is_locked": false,
     "verified": true
@@ -7768,10 +7767,10 @@
     "sentence_given": "Rick is quicker on his bike than Jonathan.",
     "keyword": "CYCLIST",
     "incomplete_phrase": "Jonathan is ... Rick.",
-    "correct_answer": "a slower cyclist than Rick",
-    "acceptable_answers": [
-      "a slower cyclist than Rick"
-    ],
+      "correct_answer": "a slower cyclist than",
+      "acceptable_answers": [
+        "a slower cyclist than"
+      ],
     "explanation": "Good answers that break the word limit are 'A slower cyclist compared to/with Rick'. Don't be shy to count the words before you choose the answer.",
     "is_locked": false,
     "verified": true
@@ -7889,12 +7888,11 @@
     "sentence_given": "We were late because of the traffic.",
     "keyword": "DELAY",
     "incomplete_phrase": "Our ... to the traffic.",
-    "correct_answer": "delay was due to",
-    "acceptable_answers": [
-      "Delay was was due",
-      "delay was due to"
-    ],
-    "explanation": "Remember that 'due to' is a structure that is more common for negative context. Since 'to' has to be used, we can't put 'because' at the end of the answer.",
+      "correct_answer": "delay was due",
+      "acceptable_answers": [
+        "delay was due"
+      ],
+      "explanation": "Use 'delay was due' because 'to' is already outside the gap: 'Our delay was due to the traffic.'",
     "is_locked": false,
     "verified": true
   },
@@ -8171,11 +8169,10 @@
     "keyword": "LONG",
     "incomplete_phrase": "You will not be fined ... you follow the rules.",
     "correct_answer": "as long as",
-    "acceptable_answers": [
-      "So long as/as long as",
-      "so long as",
-      "as long as"
-    ],
+      "acceptable_answers": [
+        "so long as",
+        "as long as"
+      ],
     "explanation": "Both structures have the same meaning, so either will do; you are probably much more familiar with the second one, but the first one works to the same effect.",
     "is_locked": false,
     "verified": true

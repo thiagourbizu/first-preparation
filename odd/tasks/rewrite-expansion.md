@@ -12,6 +12,7 @@ Test runner: `node --test` via `npm test`; production build via `npm run build`.
 - **S3 — Provenance and grouping:** new exercises keep unique numeric ids, expose their web source through the app's book grouping, and retain a source URL for provenance.
 - **S4 — Verification:** add regression tests for the new records and source groups. `npm test` passes and `npm run build` succeeds.
 - **S5 — Source selector separation:** group the Practice and Exam source selectors with `<optgroup>` headings, separating `Old sources` from `New sources` like the Options exercise selector. Keep `All sources` and every individual provider selectable.
+- **S6 — Answer boundary integrity:** answer keys must not repeat words already adjacent to the gap or contain consecutive duplicate words. Fix exercise 502 (`delay was due`) and any existing records that violate these checks.
 
 ## Tasks
 
@@ -19,6 +20,7 @@ Test runner: `node --test` via `npm test`; production build via `npm run build`.
 - **T2** · S2-S4 · inline · append exercises, add source labels, and add regression tests. — done
 - **T3** · S4 · inline · run test suite and build. — done
 - **T4** · S5 · inline · add source group metadata, grouped optgroups in Practice and Exam selectors, and group tests. — done
+- **T5** · S6 · inline · fix the reported answer-boundary errors and add dataset-wide regression checks. — done
 
 ## Log
 
@@ -39,3 +41,6 @@ Work."
 I want to have a separation there, with the old ones among th new ones..."
 - **L7** (user clarification, verbatim): "As we have done with the Options exersise, i do not know how it is called... but is like a placegolder?"
 - **L8** (implementation and verification, T4 done): added `frontend/src/services/bookGroups.js` and `bookGroups.test.js`; `getBooks()` now returns `book_groups`; Practice and Exam source selectors render `Old sources` and `New sources` optgroups. `npm test` → 121 tests, 120 pass, 0 fail, 1 pre-existing todo. `npm run build` → Vite build succeeded (1493 modules transformed).
+- **L9** (user bug report, verbatim): "Another bad excerise" — screenshot of Exercise #502 shows `Our delay was due to the traffic.` with answer `delay was due` rejected because the official key incorrectly included the already-displayed trailing `to`.
+- **L10** (implementation, T5 done): fixed exercise 502 to `delay was due`; also fixed boundary/duplicate defects in exercises 96, 451, 495, and 518. Added dataset-wide tests for answer keys repeating gap-adjacent words or consecutive duplicate words.
+- **L11** (verification, T5 done): `npm test` → 124 tests, 123 pass, 0 fail, 1 pre-existing todo. `npm run build` → Vite build succeeded (1493 modules transformed).
