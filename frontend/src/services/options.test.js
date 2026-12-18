@@ -9,6 +9,7 @@ import {
   getOptionsExercise,
   getOptionsExercises,
   scoreOptionsExercise,
+  shuffleOptionsExercise,
 } from './options.js';
 
 const exercise = optionsExercises[0];
@@ -365,4 +366,46 @@ test('exercise answer keys match the independently solved answers', () => {
       item.id,
     );
   }
+});
+
+test('shuffleOptionsExercise remaps answer letters without changing option text', () => {
+  const original = optionsExercises[0];
+  const snapshot = JSON.parse(JSON.stringify(original));
+  const shuffled = shuffleOptionsExercise(original, () => 0);
+
+  assert.deepEqual(original, snapshot, 'shuffle must not mutate the source exercise');
+  assert.equal(shuffled.example.options[shuffled.example.answer], original.example.options[original.example.answer]);
+  assert.notEqual(shuffled.example.answer, original.example.answer);
+  assert.deepEqual(
+    Object.values(shuffled.example.options).slice().sort(),
+    Object.values(original.example.options).slice().sort(),
+  );
+
+  for (const originalGap of original.gaps) {
+    const shuffledGap = shuffled.gaps.find((entry) => entry.number === originalGap.number);
+
+    assert.deepEqual(Object.keys(shuffledGap.options), OPTION_KEYS);
+    assert.deepEqual(
+      Object.values(shuffledGap.options).slice().sort(),
+      Object.values(originalGap.options).slice().sort(),
+    );
+    assert.equal(
+      shuffledGap.options[shuffledGap.answer],
+      originalGap.options[originalGap.answer],
+    );
+    assert.notDeepEqual(shuffledGap.options, originalGap.options);
+  }
+
+  const answers = Object.fromEntries(shuffled.gaps.map((entry) => [entry.number, entry.answer]));
+  assert.equal(scoreOptionsExercise(shuffled, answers).score, 8);
+});
+
+test('shuffleOptionsExercise can produce a different arrangement on each load', () => {
+  const first = shuffleOptionsExercise(optionsExercises[0], () => 0);
+  const second = shuffleOptionsExercise(optionsExercises[0], () => 0.99);
+
+  assert.notDeepEqual(
+    first.gaps.map((entry) => entry.answer),
+    second.gaps.map((entry) => entry.answer),
+  );
 });
