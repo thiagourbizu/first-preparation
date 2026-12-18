@@ -1,4 +1,5 @@
 import exercisesData from '../data/exercises.json';
+import { getBookGroup, groupBooks } from './bookGroups.js';
 import { gradeAnswer } from './grader.js';
 
 export const BOOK_LABELS = {
@@ -29,7 +30,8 @@ export function getBooks() {
   const booksData = Object.entries(counts).map(([key, count]) => ({
     key,
     title: BOOK_LABELS[key] || (key.charAt(0).toUpperCase() + key.slice(1)),
-    count
+    count,
+    group: getBookGroup(key),
   }));
 
   const sortKey = (b) => {
@@ -52,7 +54,8 @@ export function getBooks() {
 
   return {
     total_exercises: exercisesData.length,
-    books: booksData
+    books: booksData,
+    book_groups: groupBooks(booksData)
   };
 }
 
