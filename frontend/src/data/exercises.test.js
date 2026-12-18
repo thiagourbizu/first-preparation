@@ -50,3 +50,39 @@ test('Flo-Joe Two Changes exercise 3 has its fields restored', () => {
   assert.ok(exercise.acceptable_answers.includes('he did not agree with'));
   assert.equal(exercise.explanation, '(Reported speech + verb change)');
 });
+
+test('ENG Exam Test 3 exercise 2 combines into a grammatical sentence', () => {
+  const exercise = exercises.find((entry) => entry.id === 321);
+
+  assert.ok(exercise);
+  assert.equal(exercise.incomplete_phrase, 'The reason ... was its poor state.');
+  assert.equal(exercise.correct_answer, 'why the building was demolished');
+  assert.ok(exercise.acceptable_answers.includes('why the building got demolished'));
+
+  for (const answer of [exercise.correct_answer, ...exercise.acceptable_answers]) {
+    const wordCount = answer.split(/\s+/).length;
+    assert.ok(wordCount >= 2 && wordCount <= 5, `${answer} must use 2-5 words`);
+    assert.equal(
+      exercise.incomplete_phrase.replace('...', answer),
+      `The reason ${answer} was its poor state.`,
+    );
+  }
+});
+
+test('ENG Exam Test 21 exercise 2 combines into a grammatical sentence', () => {
+  const exercise = exercises.find((entry) => entry.id === 501);
+
+  assert.ok(exercise);
+  assert.equal(exercise.incomplete_phrase, 'It is ... for the current crisis.');
+  assert.equal(exercise.correct_answer, 'the management we should blame');
+  assert.ok(exercise.acceptable_answers.includes('the management we must blame'));
+
+  for (const answer of [exercise.correct_answer, ...exercise.acceptable_answers]) {
+    const wordCount = answer.split(/\s+/).length;
+    assert.ok(wordCount >= 2 && wordCount <= 5, `${answer} must use 2-5 words`);
+    assert.equal(
+      exercise.incomplete_phrase.replace('...', answer),
+      `It is ${answer} for the current crisis.`,
+    );
+  }
+});

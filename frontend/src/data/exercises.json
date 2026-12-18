@@ -4701,14 +4701,13 @@
     "exercise_number": 2,
     "sentence_given": "The building got demolished because of its poor state.",
     "keyword": "WHY",
-    "incomplete_phrase": "The ... was its poor state.",
-    "correct_answer": "reason why the building was",
+    "incomplete_phrase": "The reason ... was its poor state.",
+    "correct_answer": "why the building was demolished",
     "acceptable_answers": [
-      "reason why the building was",
-      "reason why the building was/got",
-      "reason why the building got"
+      "why the building was demolished",
+      "why the building got demolished"
     ],
-    "explanation": "Both phrases do not alter the original meaning of change, at the same time making the necessary switch to passive voice.",
+    "explanation": "Use the reason + why-clause structure: 'The reason why the building was demolished was its poor state.' Both 'was demolished' and 'got demolished' preserve the original meaning.",
     "is_locked": false,
     "verified": true
   },
@@ -7872,13 +7871,12 @@
     "sentence_given": "The management is responsible for the current crisis.",
     "keyword": "BLAME",
     "incomplete_phrase": "It is ... for the current crisis.",
-    "correct_answer": "is the management we should blame",
+    "correct_answer": "the management we should blame",
     "acceptable_answers": [
-      "is the management we should blame",
-      "is the management we must blame",
-      "Is the management we should/must blame"
+      "the management we should blame",
+      "the management we must blame"
     ],
-    "explanation": "Answering 'Is the management that is to blame' is grammatically correct, but it exceeds the word limit of five words.",
+    "explanation": "Use a cleft sentence: 'It is the management we should blame for the current crisis.' The answer uses five words and keeps BLAME unchanged.",
     "is_locked": false,
     "verified": true
   },
