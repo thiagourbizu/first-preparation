@@ -13,6 +13,11 @@ export const BOOK_LABELS = {
   "ESL Lounge": "Book 4 — ESL Lounge Worksheets",
   "handbook": "Cambridge Official Handbook",
   "ENG XAM": "Cambridge Official Handbook",
+  "EnglishRevealed": "EnglishRevealed — Key Word Transformations",
+  "KSE Academy": "KSE Academy — Key Word Transformations",
+  "Autoenglish": "Autoenglish — Key Word Transformations",
+  "UsingEnglish": "UsingEnglish — Sentence Transformations",
+  "EnglishSmarts": "EnglishSmarts — Key Word Transformations",
 };
 
 export function getBooks() {
@@ -35,7 +40,12 @@ export function getBooks() {
     if (k === 'book3') return '3';
     if (k === 'book4') return '4';
     if (k === 'handbook') return '5';
-    return '9';
+    if (k === 'EnglishRevealed') return '6';
+    if (k === 'KSE Academy') return '7';
+    if (k === 'Autoenglish') return '8';
+    if (k === 'UsingEnglish') return '9';
+    if (k === 'EnglishSmarts') return '10';
+    return '99';
   };
 
   booksData.sort((a, b) => sortKey(a).localeCompare(sortKey(b)));

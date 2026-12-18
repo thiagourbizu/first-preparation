@@ -14353,5 +14353,1409 @@
     "explanation": "",
     "is_locked": false,
     "verified": true
+  },
+  {
+    "id": 1056,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 1,
+    "sentence_given": "It wasn't Mark that you met in the shop.",
+    "keyword": "HAVE",
+    "incomplete_phrase": "It ... Mark that you met in the shop.",
+    "correct_answer": "couldn't have been",
+    "acceptable_answers": [
+      "couldn't have been",
+      "could not have been",
+      "can't have been"
+    ],
+    "explanation": "Negative logical assumption: couldn't/can't + have + past participle.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1057,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 2,
+    "sentence_given": "She was just going to have her breakfast when the phone rang.",
+    "keyword": "ABOUT",
+    "incomplete_phrase": "She was just ... breakfast when the phone rang.",
+    "correct_answer": "about to have her",
+    "acceptable_answers": [
+      "about to have her"
+    ],
+    "explanation": "Be about to + infinitive for something going to happen very soon.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1058,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 3,
+    "sentence_given": "Steve didn't manage to complete his work.",
+    "keyword": "FAILED",
+    "incomplete_phrase": "Steve ... his work.",
+    "correct_answer": "failed to complete",
+    "acceptable_answers": [
+      "failed to complete"
+    ],
+    "explanation": "Fail + to + infinitive means not succeed in doing something.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1059,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 4,
+    "sentence_given": "How long has she been studying English?",
+    "keyword": "BEGIN",
+    "incomplete_phrase": "When ... studying English?",
+    "correct_answer": "did she begin",
+    "acceptable_answers": [
+      "did she begin"
+    ],
+    "explanation": "Present perfect continuous to past simple: how long -> when did.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1060,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 5,
+    "sentence_given": "George wrote his last novel five years ago.",
+    "keyword": "WAS",
+    "incomplete_phrase": "It ... George wrote his last novel.",
+    "correct_answer": "was five years ago when",
+    "acceptable_answers": [
+      "was five years ago when",
+      "was five years ago that"
+    ],
+    "explanation": "Cleft sentence used to emphasise the time.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1061,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 1",
+    "page": 1,
+    "exercise_number": 6,
+    "sentence_given": "Nobody took any notice of his bad behaviour.",
+    "keyword": "ATTENTION",
+    "incomplete_phrase": "Nobody ... his bad behaviour.",
+    "correct_answer": "paid any attention to",
+    "acceptable_answers": [
+      "paid any attention to",
+      "paid attention to"
+    ],
+    "explanation": "Idiom: pay attention to.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_1.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1062,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 1,
+    "sentence_given": "Was it necessary for her to spend so much money on it?",
+    "keyword": "HAVE",
+    "incomplete_phrase": "Did ... spend so much money on it?",
+    "correct_answer": "she have to",
+    "acceptable_answers": [
+      "she have to"
+    ],
+    "explanation": "Have to + infinitive for obligation stated as a fact.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1063,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 2,
+    "sentence_given": "She's driving too fast for me to keep up with her.",
+    "keyword": "ENOUGH",
+    "incomplete_phrase": "She ... for me to keep up with her.",
+    "correct_answer": "is not driving slowly enough",
+    "acceptable_answers": [
+      "is not driving slowly enough",
+      "isn't driving slowly enough"
+    ],
+    "explanation": "Too + adverb is rewritten as not + adverb + enough.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1064,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 3,
+    "sentence_given": "Susan and Frank don't like each other.",
+    "keyword": "WELL",
+    "incomplete_phrase": "Susan and Frank don't ... with each other.",
+    "correct_answer": "get on well",
+    "acceptable_answers": [
+      "get on well"
+    ],
+    "explanation": "Get on well with somebody means have a friendly relationship.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1065,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 4,
+    "sentence_given": "It's possible that he hasn't been informed about his uncle's death.",
+    "keyword": "MIGHT",
+    "incomplete_phrase": "He ... informed about his uncle's death.",
+    "correct_answer": "might not have been",
+    "acceptable_answers": [
+      "might not have been"
+    ],
+    "explanation": "Possibility in the past: might not + have + past participle.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1066,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 5,
+    "sentence_given": "Mark is very patient, he'll never give up.",
+    "keyword": "TOO",
+    "incomplete_phrase": "Mark is ... give up.",
+    "correct_answer": "too patient to",
+    "acceptable_answers": [
+      "too patient to",
+      "too patient to ever"
+    ],
+    "explanation": "Too + adjective + to + verb.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1067,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 2",
+    "page": 2,
+    "exercise_number": 6,
+    "sentence_given": "I'm sorry I didn't go to college.",
+    "keyword": "REGRET",
+    "incomplete_phrase": "I ... to college.",
+    "correct_answer": "regret not going",
+    "acceptable_answers": [
+      "regret not going",
+      "regret not having gone"
+    ],
+    "explanation": "Regret is followed by a gerund.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_2.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1068,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 1,
+    "sentence_given": "The boss didn't really like the employee.",
+    "keyword": "IMPRESSION",
+    "incomplete_phrase": "The employee didn't really ... the boss.",
+    "correct_answer": "make an impression on",
+    "acceptable_answers": [
+      "make an impression on"
+    ],
+    "explanation": "Collocation: make an impression on somebody.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1069,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 2,
+    "sentence_given": "Martin inherited the house after his mother's death.",
+    "keyword": "INTO",
+    "incomplete_phrase": "Martin ... the house after his mother's death.",
+    "correct_answer": "came into",
+    "acceptable_answers": [
+      "came into"
+    ],
+    "explanation": "Phrasal verb: come into something means inherit it.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1070,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 3,
+    "sentence_given": "It was a mistake to go to that pub.",
+    "keyword": "HAVE",
+    "incomplete_phrase": "We ... to that pub.",
+    "correct_answer": "shouldn't have gone",
+    "acceptable_answers": [
+      "shouldn't have gone",
+      "should not have gone"
+    ],
+    "explanation": "Criticism of past action: shouldn't + have + past participle.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1071,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 4,
+    "sentence_given": "Robert borrowed my car yesterday.",
+    "keyword": "TO",
+    "incomplete_phrase": "I ... Robert yesterday.",
+    "correct_answer": "lent my car to",
+    "acceptable_answers": [
+      "lent my car to"
+    ],
+    "explanation": "Verb with two objects: lend something to somebody.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1072,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 5,
+    "sentence_given": "Please send me some more information.",
+    "keyword": "GRATEFUL",
+    "incomplete_phrase": "I ... you would send me some more information.",
+    "correct_answer": "would be grateful if",
+    "acceptable_answers": [
+      "would be grateful if",
+      "'d be grateful if"
+    ],
+    "explanation": "Polite request: I would be grateful if you would...",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1073,
+    "book": "EnglishRevealed",
+    "page_identifier": "EnglishRevealed - Key Word Transformations 4",
+    "page": 4,
+    "exercise_number": 6,
+    "sentence_given": "Why did you sell such a great car?",
+    "keyword": "MADE",
+    "incomplete_phrase": "What ... such a great car?",
+    "correct_answer": "made you sell",
+    "acceptable_answers": [
+      "made you sell"
+    ],
+    "explanation": "Causative: make + object + bare infinitive.",
+    "source_url": "https://www.englishrevealed.co.uk/FCE/Part4/fce_key_word_transformations_486237890903.php",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1074,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 1,
+    "sentence_given": "'I didn't intend to break your vase,' Polly told her aunt.",
+    "keyword": "MEANT",
+    "incomplete_phrase": "Polly told her aunt that she ... her vase.",
+    "correct_answer": "had not meant to break",
+    "acceptable_answers": [
+      "had not meant to break",
+      "had never meant to break",
+      "never meant to break"
+    ],
+    "explanation": "Reported speech moves didn't intend to past perfect; intend to becomes mean to.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1075,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 2,
+    "sentence_given": "The concert tickets cost £60, while the theatre tickets were only £30.",
+    "keyword": "TWICE",
+    "incomplete_phrase": "The concert tickets ... the theatre tickets.",
+    "correct_answer": "cost twice as much as",
+    "acceptable_answers": [
+      "cost twice as much as",
+      "were twice as much as",
+      "were twice as expensive as",
+      "were twice the price of",
+      "cost twice the price of"
+    ],
+    "explanation": "Double the price: twice as much as or twice as expensive as; keep the past tense.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1076,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 3,
+    "sentence_given": "Ethan started playing golf two years ago, and now he plays every weekend.",
+    "keyword": "TOOK",
+    "incomplete_phrase": "It is two years ... golf, and now he plays every weekend.",
+    "correct_answer": "since Ethan took up",
+    "acceptable_answers": [
+      "since Ethan took up",
+      "since Ethan first took up",
+      "since Ethan took up playing"
+    ],
+    "explanation": "It is two years since + past simple; start a hobby is take up.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1077,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 4,
+    "sentence_given": "It wasn't easy for us to find a parking space near the stadium.",
+    "keyword": "DIFFICULTY",
+    "incomplete_phrase": "We ... a parking space near the stadium.",
+    "correct_answer": "had difficulty finding",
+    "acceptable_answers": [
+      "had difficulty finding",
+      "had some difficulty finding",
+      "had difficulty in finding",
+      "had some difficulty in finding"
+    ],
+    "explanation": "Have difficulty (in) + -ing.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1078,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 5,
+    "sentence_given": "The train should have left at 8.15, but it didn't leave until 8.45.",
+    "keyword": "SUPPOSED",
+    "incomplete_phrase": "The train ... at 8.15, but it didn't leave until 8.45.",
+    "correct_answer": "was supposed to leave",
+    "acceptable_answers": [
+      "was supposed to leave",
+      "was supposed to depart",
+      "was supposed to go",
+      "was supposed to have left"
+    ],
+    "explanation": "Should have left becomes was supposed to + infinitive.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1079,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 1",
+    "page": 2,
+    "exercise_number": 6,
+    "sentence_given": "I spoke to a man. Two teenagers had stolen his car the night before.",
+    "keyword": "WHOSE",
+    "incomplete_phrase": "I spoke to a man ... by two teenagers the night before.",
+    "correct_answer": "whose car had been stolen",
+    "acceptable_answers": [
+      "whose car had been stolen",
+      "whose car was stolen"
+    ],
+    "explanation": "Whose replaces his before the noun; the relative clause becomes passive.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1080,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 1,
+    "sentence_given": "'Who owns this umbrella?' the receptionist asked me.",
+    "keyword": "BELONGED",
+    "incomplete_phrase": "The receptionist asked me ...",
+    "correct_answer": "who this umbrella belonged to",
+    "acceptable_answers": [
+      "who this umbrella belonged to",
+      "to whom this umbrella belonged",
+      "whom this umbrella belonged to"
+    ],
+    "explanation": "Reported question uses statement word order; own becomes belong to.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1081,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 2,
+    "sentence_given": "I can't give you a lift because I don't have a car.",
+    "keyword": "COULD",
+    "incomplete_phrase": "If I ... give you a lift.",
+    "correct_answer": "had a car, I could",
+    "acceptable_answers": [
+      "had a car, I could",
+      "owned a car, I could"
+    ],
+    "explanation": "Second conditional: if + past simple, could + infinitive.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1082,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 3,
+    "sentence_given": "My sister persuaded me to go to the gym with her.",
+    "keyword": "TALKED",
+    "incomplete_phrase": "My sister ... to the gym with her.",
+    "correct_answer": "talked me into going",
+    "acceptable_answers": [
+      "talked me into going",
+      "talked me into coming"
+    ],
+    "explanation": "Persuade someone to do becomes talk someone into + -ing.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1083,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 4,
+    "sentence_given": "It would be a waste of time to repair the old printer.",
+    "keyword": "WORTH",
+    "incomplete_phrase": "It ... the old printer.",
+    "correct_answer": "is not worth repairing",
+    "acceptable_answers": [
+      "is not worth repairing",
+      "isn't worth repairing",
+      "is not worth fixing",
+      "is not worth mending",
+      "would not be worth repairing"
+    ],
+    "explanation": "A waste of time becomes not worth + -ing.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1084,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 5,
+    "sentence_given": "Omar and Leila were both absent from the meeting.",
+    "keyword": "NEITHER",
+    "incomplete_phrase": "... to the meeting.",
+    "correct_answer": "Neither Omar nor Leila came",
+    "acceptable_answers": [
+      "Neither Omar nor Leila came",
+      "Neither Omar nor Leila went",
+      "Neither Leila nor Omar came",
+      "Neither Leila nor Omar went"
+    ],
+    "explanation": "Both absent becomes neither ... nor with a positive verb.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1085,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 2",
+    "page": 3,
+    "exercise_number": 6,
+    "sentence_given": "It's been months since my cousin Tobi last contacted me.",
+    "keyword": "TOUCH",
+    "incomplete_phrase": "My cousin Tobi ... with me for months.",
+    "correct_answer": "has not been in touch",
+    "acceptable_answers": [
+      "has not been in touch",
+      "has not got in touch",
+      "has not gotten in touch",
+      "has not kept in touch",
+      "has been out of touch"
+    ],
+    "explanation": "Contact becomes be/get/keep in touch; use the present perfect with for months.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1086,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 1,
+    "sentence_given": "The museum didn't let visitors take photos of the paintings.",
+    "keyword": "ALLOWED",
+    "incomplete_phrase": "Visitors ... photos of the paintings in the museum.",
+    "correct_answer": "were not allowed to take",
+    "acceptable_answers": [
+      "were not allowed to take",
+      "weren't allowed to take"
+    ],
+    "explanation": "Didn't let becomes the passive weren't allowed to + infinitive.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1087,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 2,
+    "sentence_given": "Samir is more confident than his younger brother.",
+    "keyword": "LESS",
+    "incomplete_phrase": "Samir's younger brother has ... Samir.",
+    "correct_answer": "less confidence than",
+    "acceptable_answers": [
+      "less confidence than"
+    ],
+    "explanation": "Reverse the comparison and turn confident into the noun confidence.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1088,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 3,
+    "sentence_given": "Deepa began to admire her aunt when she was a little girl, and she still does.",
+    "keyword": "LOOKED",
+    "incomplete_phrase": "Deepa ... her aunt ever since she was a little girl.",
+    "correct_answer": "has looked up to",
+    "acceptable_answers": [
+      "has looked up to",
+      "has always looked up to"
+    ],
+    "explanation": "Present perfect with ever since; admire becomes look up to.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1089,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 4,
+    "sentence_given": "Cecily is sorry that she didn't learn to swim when she was younger.",
+    "keyword": "REGRETS",
+    "incomplete_phrase": "Cecily ... to swim when she was younger.",
+    "correct_answer": "regrets not learning",
+    "acceptable_answers": [
+      "regrets not learning",
+      "regrets not having learnt",
+      "regrets not having learned",
+      "regrets never learning",
+      "regrets she did not learn"
+    ],
+    "explanation": "Be sorry that becomes regret + -ing or a that-clause.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1090,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 5,
+    "sentence_given": "In spite of the restaurant being nearly empty, we had to wait ages for our food.",
+    "keyword": "EVEN",
+    "incomplete_phrase": "We had to wait ages for our food ... nearly empty.",
+    "correct_answer": "even though the restaurant was",
+    "acceptable_answers": [
+      "even though the restaurant was",
+      "even with the restaurant being",
+      "even though the place was"
+    ],
+    "explanation": "In spite of + -ing becomes even though + finite clause.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1091,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 3",
+    "page": 4,
+    "exercise_number": 6,
+    "sentence_given": "I'm sure Zac has forgotten his keys again.",
+    "keyword": "BOUND",
+    "incomplete_phrase": "Zac ... his keys again.",
+    "correct_answer": "is bound to have forgotten",
+    "acceptable_answers": [
+      "is bound to have forgotten"
+    ],
+    "explanation": "Be sure becomes be bound to; the perfect infinitive refers to something already happening.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1092,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 4",
+    "page": 5,
+    "exercise_number": 1,
+    "sentence_given": "'Why don't we have a picnic by the lake?' said Dina.",
+    "keyword": "IDEA",
+    "incomplete_phrase": "Dina ... a picnic by the lake.",
+    "correct_answer": "had the idea of having",
+    "acceptable_answers": [
+      "had the idea of having",
+      "had the idea of holding"
+    ],
+    "explanation": "A suggestion can be expressed with have the idea of + -ing.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1093,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 4",
+    "page": 5,
+    "exercise_number": 2,
+    "sentence_given": "No other café in town serves coffee that is anywhere near as good as Matilde's.",
+    "keyword": "FAR",
+    "incomplete_phrase": "Matilde's café serves ... in town.",
+    "correct_answer": "by far the best coffee",
+    "acceptable_answers": [
+      "by far the best coffee",
+      "the best coffee by far",
+      "by far the finest coffee",
+      "the finest coffee by far"
+    ],
+    "explanation": "No other ... as good becomes a superlative strengthened by by far.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1094,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 4",
+    "page": 5,
+    "exercise_number": 3,
+    "sentence_given": "The council is going to demolish the old cinema next spring.",
+    "keyword": "DOWN",
+    "incomplete_phrase": "The old cinema is going ... by the council next spring.",
+    "correct_answer": "to be knocked down",
+    "acceptable_answers": [
+      "to be knocked down",
+      "to be pulled down",
+      "to be torn down"
+    ],
+    "explanation": "Passive infinitive: is going to be + past participle; demolish becomes knock/pull/tear down.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1095,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 4",
+    "page": 5,
+    "exercise_number": 5,
+    "sentence_given": "It's a pity we didn't use the sunny weekend to paint the garden fence.",
+    "keyword": "ADVANTAGE",
+    "incomplete_phrase": "I wish we ... the sunny weekend to paint the garden fence.",
+    "correct_answer": "had taken full advantage of",
+    "acceptable_answers": [
+      "had taken full advantage of",
+      "had taken advantage of"
+    ],
+    "explanation": "Wish + past perfect for a past regret; use an opportunity is take advantage of.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1096,
+    "book": "KSE Academy",
+    "page_identifier": "KSE Academy - Exercise 4",
+    "page": 5,
+    "exercise_number": 6,
+    "sentence_given": "Living in such a noisy city still feels strange to Tomos.",
+    "keyword": "USED",
+    "incomplete_phrase": "Tomos is still ... in such a noisy city.",
+    "correct_answer": "not used to living",
+    "acceptable_answers": [
+      "not used to living",
+      "getting used to living",
+      "not used to life",
+      "getting used to life"
+    ],
+    "explanation": "Be used to / get used to + -ing or noun.",
+    "source_url": "https://kseacademy.com/en/cambridge/b2-first-fce/use-of-english/part-4",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1097,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 1,
+    "sentence_given": "It was silly of him to buy the software without reading the requirements.",
+    "keyword": "OUGHT",
+    "incomplete_phrase": "He ... the requirements before buying the software.",
+    "correct_answer": "ought to have read",
+    "acceptable_answers": [
+      "ought to have read"
+    ],
+    "explanation": "Ought to have + past participle for an action that should have happened in the past.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1098,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 2,
+    "sentence_given": "She prefers going to vegetarian restaurants to Italian ones.",
+    "keyword": "RATHER",
+    "incomplete_phrase": "She ... vegetarian restaurants than Italian ones.",
+    "correct_answer": "would rather go to",
+    "acceptable_answers": [
+      "would rather go to"
+    ],
+    "explanation": "Prefer + -ing to becomes would rather + bare infinitive + than.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1099,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 3,
+    "sentence_given": "The English teacher had the respect of his students.",
+    "keyword": "UP",
+    "incomplete_phrase": "The students ... English teacher.",
+    "correct_answer": "looked up to their",
+    "acceptable_answers": [
+      "looked up to their",
+      "looked up to the"
+    ],
+    "explanation": "Phrasal verb: look up to somebody means respect them.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1100,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 4,
+    "sentence_given": "The lawyers postponed the meeting until the following month.",
+    "keyword": "OFF",
+    "incomplete_phrase": "The meeting ... the lawyers until the following month.",
+    "correct_answer": "was put off by",
+    "acceptable_answers": [
+      "was put off by"
+    ],
+    "explanation": "Passive: postpone becomes put off.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1101,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 5,
+    "sentence_given": "The tour guide took the Americans to the castle.",
+    "keyword": "TAKEN",
+    "incomplete_phrase": "The Americans ... by the tour guide.",
+    "correct_answer": "were taken to the castle",
+    "acceptable_answers": [
+      "were taken to the castle"
+    ],
+    "explanation": "Passive transformation of took the Americans to the castle.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1102,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 6,
+    "sentence_given": "They say beef production produces 20% of global greenhouse gas emissions.",
+    "keyword": "SAID",
+    "incomplete_phrase": "Beef production ... 20% of global greenhouse gas emissions.",
+    "correct_answer": "is said to produce",
+    "acceptable_answers": [
+      "is said to produce"
+    ],
+    "explanation": "Impersonal passive: is said to + infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1103,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 7,
+    "sentence_given": "\"Switch off your mobile in Bob's classes,\" Carlos said to Maria.",
+    "keyword": "WARNED",
+    "incomplete_phrase": "Carlos ... her mobile in Bob's classes.",
+    "correct_answer": "warned Maria to switch off",
+    "acceptable_answers": [
+      "warned Maria to switch off"
+    ],
+    "explanation": "Reported command: warn + object + to + infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1104,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Use of English Part 4",
+    "page": 1,
+    "exercise_number": 8,
+    "sentence_given": "Jason regrets losing his temper with his son.",
+    "keyword": "WISHES",
+    "incomplete_phrase": "Jason ... his temper with his son.",
+    "correct_answer": "wishes he hadn't lost",
+    "acceptable_answers": [
+      "wishes he hadn't lost",
+      "wishes he had not lost"
+    ],
+    "explanation": "Regret is rewritten with wish + past perfect.",
+    "source_url": "https://www.autoenglish.org/FCEUse/UseofEnglishPart4.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1105,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 1,
+    "sentence_given": "We knew we had to arrive by nine.",
+    "keyword": "NECESSARY",
+    "incomplete_phrase": "We knew that ... by nine.",
+    "correct_answer": "it was necessary to arrive",
+    "acceptable_answers": [
+      "it was necessary to arrive"
+    ],
+    "explanation": "Had to is rewritten as it was necessary to + infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1106,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 2,
+    "sentence_given": "They weren't allowed to stay out late when they lived with their parents.",
+    "keyword": "LET",
+    "incomplete_phrase": "Their parents ... stay out late when they lived at home.",
+    "correct_answer": "would not let them",
+    "acceptable_answers": [
+      "would not let them",
+      "wouldn't let them",
+      "did not let them",
+      "didn't let them"
+    ],
+    "explanation": "Not allowed to becomes would not let + object + bare infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1107,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 3,
+    "sentence_given": "Because of the snow, we weren't allowed to take the mountain road.",
+    "keyword": "LET",
+    "incomplete_phrase": "Because of the snow, the police ... the mountain road.",
+    "correct_answer": "would not let us take",
+    "acceptable_answers": [
+      "would not let us take",
+      "wouldn't let us take"
+    ],
+    "explanation": "Passive idea of not being allowed becomes would not let us + bare infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1108,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 4,
+    "sentence_given": "It was careless of him to go without checking the times.",
+    "keyword": "OUGHT",
+    "incomplete_phrase": "He ... the times before going.",
+    "correct_answer": "ought to have checked",
+    "acceptable_answers": [
+      "ought to have checked"
+    ],
+    "explanation": "Ought to have + past participle for a past action that was advisable.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1109,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 5,
+    "sentence_given": "It was very bad of you to use my mobile without asking my permission.",
+    "keyword": "OUGHT",
+    "incomplete_phrase": "You ... before you used my mobile.",
+    "correct_answer": "ought to have asked",
+    "acceptable_answers": [
+      "ought to have asked",
+      "ought to have asked me"
+    ],
+    "explanation": "Ought to have + past participle for a past obligation.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1110,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 6,
+    "sentence_given": "\"Is Andy accustomed to the climate yet?\"",
+    "keyword": "USED",
+    "incomplete_phrase": "\"Has Andy ... yet?\"",
+    "correct_answer": "got used to the climate",
+    "acceptable_answers": [
+      "got used to the climate",
+      "gotten used to the climate"
+    ],
+    "explanation": "Be accustomed to becomes get used to; both British and American participles are shown.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1111,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 7,
+    "sentence_given": "Dave prefers eating sandwiches to a proper meal.",
+    "keyword": "RATHER",
+    "incomplete_phrase": "Dave ... than a proper meal.",
+    "correct_answer": "would rather eat sandwiches",
+    "acceptable_answers": [
+      "would rather eat sandwiches"
+    ],
+    "explanation": "Prefer + -ing to becomes would rather + bare infinitive + than.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1112,
+    "book": "Autoenglish",
+    "page_identifier": "Autoenglish - Modal Verb Key Word Transformations",
+    "page": 2,
+    "exercise_number": 8,
+    "sentence_given": "I prefer to arrive an hour early.",
+    "keyword": "RATHER",
+    "incomplete_phrase": "I ... an hour early.",
+    "correct_answer": "would rather arrive",
+    "acceptable_answers": [
+      "would rather arrive",
+      "'d rather arrive"
+    ],
+    "explanation": "Prefer to + infinitive becomes would rather + bare infinitive.",
+    "source_url": "https://www.autoenglish.org/FCEUse/modaltransformations.htm",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1113,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 1,
+    "sentence_given": "Tom thought that the party would be more exciting than it turned out to be.",
+    "keyword": "NOT",
+    "incomplete_phrase": "The party ... as Tom had thought it would be.",
+    "correct_answer": "was not as exciting",
+    "acceptable_answers": [
+      "was not as exciting",
+      "was not so exciting"
+    ],
+    "explanation": "More exciting than becomes not as exciting as.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1114,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 2,
+    "sentence_given": "Tom doesn't speak French nearly as well now as he used to.",
+    "keyword": "MUCH",
+    "incomplete_phrase": "Tom used to ... he does now.",
+    "correct_answer": "speak French much better than",
+    "acceptable_answers": [
+      "speak French much better than"
+    ],
+    "explanation": "Not nearly as well as becomes much better than.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1115,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 3,
+    "sentence_given": "There is not much difference between your essay and mine.",
+    "keyword": "VERY",
+    "incomplete_phrase": "Your essay is ... mine.",
+    "correct_answer": "very similar to",
+    "acceptable_answers": [
+      "very similar to"
+    ],
+    "explanation": "Not much difference becomes very similar to.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1116,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 4,
+    "sentence_given": "We have fairly similar opinions on climate change.",
+    "keyword": "QUITE",
+    "incomplete_phrase": "Our opinions on climate change ... common.",
+    "correct_answer": "have quite a lot in",
+    "acceptable_answers": [
+      "have quite a lot in"
+    ],
+    "explanation": "Fairly similar opinions becomes have quite a lot in common.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1117,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 5,
+    "sentence_given": "The journals' titles are absolutely identical.",
+    "keyword": "EXACTLY",
+    "incomplete_phrase": "The journals ... titles.",
+    "correct_answer": "have exactly the same",
+    "acceptable_answers": [
+      "have exactly the same"
+    ],
+    "explanation": "Absolutely identical becomes have exactly the same.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1118,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 6,
+    "sentence_given": "Our ideas on how to change the company have absolutely nothing in common.",
+    "keyword": "DIFFERENT",
+    "incomplete_phrase": "We ... on how to change the company.",
+    "correct_answer": "have completely different ideas",
+    "acceptable_answers": [
+      "have completely different ideas"
+    ],
+    "explanation": "Nothing in common becomes have completely different ideas.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1119,
+    "book": "UsingEnglish",
+    "page_identifier": "UsingEnglish - Comparing & Contrasting",
+    "page": 1,
+    "exercise_number": 7,
+    "sentence_given": "Compared to his holiday, mine was luxurious.",
+    "keyword": "MORE",
+    "incomplete_phrase": "My holiday ... his was.",
+    "correct_answer": "was more luxurious than",
+    "acceptable_answers": [
+      "was more luxurious than"
+    ],
+    "explanation": "Compared to becomes more + adjective + than.",
+    "source_url": "https://www.usingenglish.com/teachers/lesson-plans/view-cambridge-first-certificate-fce-use-of-english-sentence-transformations-comparing-contrasting/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1120,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 8",
+    "page": 8,
+    "exercise_number": 2,
+    "sentence_given": "You gave me some really good advice. If only I had listened to you.",
+    "keyword": "OUGHT",
+    "incomplete_phrase": "I ... to you.",
+    "correct_answer": "ought to have listened",
+    "acceptable_answers": [
+      "ought to have listened"
+    ],
+    "explanation": "Ought to have + past participle expresses a past action that should have happened.",
+    "source_url": "https://englishsmarts.com/2025/05/31/key-word-transformation-exercise-8-modals/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1121,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 8",
+    "page": 8,
+    "exercise_number": 3,
+    "sentence_given": "You aren't allowed to give anyone your password.",
+    "keyword": "MUST",
+    "incomplete_phrase": "Your password ... anyone.",
+    "correct_answer": "must not be given to",
+    "acceptable_answers": [
+      "must not be given to"
+    ],
+    "explanation": "Prohibition becomes must not be + past participle.",
+    "source_url": "https://englishsmarts.com/2025/05/31/key-word-transformation-exercise-8-modals/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1122,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 8",
+    "page": 8,
+    "exercise_number": 5,
+    "sentence_given": "It will be necessary to stop the tennis match if the rain gets any heavier.",
+    "keyword": "HAVE",
+    "incomplete_phrase": "The tennis match ... if the rain gets any heavier.",
+    "correct_answer": "will have to be stopped",
+    "acceptable_answers": [
+      "will have to be stopped"
+    ],
+    "explanation": "Future necessity in the passive: will have to be + past participle.",
+    "source_url": "https://englishsmarts.com/2025/05/31/key-word-transformation-exercise-8-modals/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1123,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 8",
+    "page": 8,
+    "exercise_number": 6,
+    "sentence_given": "\"Any idea where Sue is?\" - \"It is possible she is walking the dogs.\"",
+    "keyword": "MIGHT",
+    "incomplete_phrase": "\"I think ... the dogs.\"",
+    "correct_answer": "she might be walking",
+    "acceptable_answers": [
+      "she might be walking"
+    ],
+    "explanation": "Possibility at the moment: might be + -ing.",
+    "source_url": "https://englishsmarts.com/2025/05/31/key-word-transformation-exercise-8-modals/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1124,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 1,
+    "sentence_given": "It's a pity the cinema closed down.",
+    "keyword": "WISH",
+    "incomplete_phrase": "I ... closed down.",
+    "correct_answer": "wish the cinema hadn't",
+    "acceptable_answers": [
+      "wish the cinema hadn't",
+      "wish the cinema had not"
+    ],
+    "explanation": "Wish + past perfect for a past regret.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1125,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 2,
+    "sentence_given": "Unfortunately I don't have enough money to go on the trip.",
+    "keyword": "ONLY",
+    "incomplete_phrase": "If ... enough money to go on the trip.",
+    "correct_answer": "only I had",
+    "acceptable_answers": [
+      "only I had"
+    ],
+    "explanation": "If only + past simple expresses a present wish.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1126,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 3,
+    "sentence_given": "Otis is sad that he was so nervous in his interview.",
+    "keyword": "WISHES",
+    "incomplete_phrase": "Otis ... so nervous in his interview.",
+    "correct_answer": "wishes he hadn't been",
+    "acceptable_answers": [
+      "wishes he hadn't been",
+      "wishes he had not been"
+    ],
+    "explanation": "Wishes + past perfect for a past regret.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1127,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 4,
+    "sentence_given": "I'm annoyed that it has been raining for so long. I want to go out.",
+    "keyword": "STOP",
+    "incomplete_phrase": "I wish ... raining. I want to go out.",
+    "correct_answer": "it would stop",
+    "acceptable_answers": [
+      "it would stop"
+    ],
+    "explanation": "Wish + would + bare infinitive for annoyance about an ongoing action.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1128,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 5,
+    "sentence_given": "Joe regretted wasting so much time on social media.",
+    "keyword": "ONLY",
+    "incomplete_phrase": "If ... so much time on social media.",
+    "correct_answer": "only Joe hadn't wasted",
+    "acceptable_answers": [
+      "only Joe hadn't wasted",
+      "only Joe had not wasted"
+    ],
+    "explanation": "If only + past perfect for a past regret.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
+  },
+  {
+    "id": 1129,
+    "book": "EnglishSmarts",
+    "page_identifier": "EnglishSmarts - Exercise 9",
+    "page": 9,
+    "exercise_number": 6,
+    "sentence_given": "Eliza is annoyed that her boss holds meetings at six o'clock on Fridays.",
+    "keyword": "WOULD",
+    "incomplete_phrase": "Eliza wishes ... meetings at six o'clock on Fridays.",
+    "correct_answer": "her boss would not hold",
+    "acceptable_answers": [
+      "her boss would not hold",
+      "her boss wouldn't hold"
+    ],
+    "explanation": "Wishes + would not + bare infinitive for annoyance with a habit.",
+    "source_url": "https://englishsmarts.com/2025/10/05/key-word-transformation-exercise-9-wish-if-only/",
+    "is_locked": false,
+    "verified": true
   }
+
 ]
