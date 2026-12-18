@@ -6,6 +6,8 @@ import {
   getOptionsExercise,
   getOptionsExercises,
   scoreOptionsExercise,
+  shuffleOptionsExercise,
+  toggleOptionsAnswer,
 } from '../services/options.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -13,9 +15,10 @@ const LETTERS = ['A', 'B', 'C', 'D'];
 const collections = getOptionsCollections();
 const exercises = getOptionsExercises();
 const selectedId = ref(exercises[0]?.id || '');
-const exercise = computed(
-  () => getOptionsExercise(selectedId.value) || exercises[0],
+const activeExercise = ref(
+  shuffleOptionsExercise(getOptionsExercise(selectedId.value) || exercises[0]),
 );
+const exercise = computed(() => activeExercise.value);
 const groupedExercises = computed(() =>
   collections
     .map((collection) => ({
@@ -101,6 +104,15 @@ function optionClass(gap, letter) {
   return 'border-nordic-200 bg-nordic-50 text-nordic-400';
 }
 
+function toggleAnswer(number, letter) {
+  const next = toggleOptionsAnswer(answers[number], letter);
+  if (next) {
+    answers[number] = next;
+  } else {
+    delete answers[number];
+  }
+}
+
 function submit() {
   result.value = scoreOptionsExercise(exercise.value, answers);
   submitted.value = true;
@@ -109,11 +121,22 @@ function submit() {
   });
 }
 
-function reset() {
+function clearAnswers() {
   for (const key of Object.keys(answers)) delete answers[key];
   submitted.value = false;
   result.value = null;
+}
+
+function loadExercise() {
+  activeExercise.value = shuffleOptionsExercise(
+    getOptionsExercise(selectedId.value) || exercises[0],
+  );
+  clearAnswers();
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function retryExercise() {
+  loadExercise();
 }
 </script>
 
@@ -145,7 +168,7 @@ function reset() {
         <select
           v-model="selectedId"
           class="w-full sm:w-auto sm:min-w-[22rem] rounded-xl border border-nordic-200 bg-white px-3 py-2 text-sm font-semibold text-nordic-800 focus:outline-none focus:ring-1 focus:ring-cobalt focus:border-cobalt"
-          @change="reset"
+          @change="loadExercise"
         >
           <optgroup
             v-for="group in groupedExercises"
@@ -165,6 +188,8 @@ function reset() {
 
       <p class="text-sm text-nordic-500 leading-relaxed">
         Choose the best answer (A, B, C or D) for each gap. One mark per correct answer.
+        Option positions are shuffled each time you load or restart an exercise.
+        Click a selected option again to clear it.
       </p>
     </div>
 
@@ -303,13 +328,14 @@ function reset() {
                     ]"
                   >
                     <input
-                      v-model="answers[gap.number]"
+                      :checked="answers[gap.number] === letter"
                       type="radio"
                       :name="`gap-${gap.number}`"
                       :value="letter"
                       :disabled="submitted"
                       :aria-label="`Question ${gap.number}, option ${letter}: ${gap.options[letter]}`"
                       class="sr-only"
+                      @click="toggleAnswer(gap.number, letter)"
                     />
                     <span class="font-heading font-bold text-xs uppercase">
                       {{ letter }}
@@ -345,7 +371,7 @@ function reset() {
         <button
           v-if="submitted"
           class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl border border-nordic-200 text-nordic-700 font-semibold text-xs hover:border-nordic-400 hover:bg-nordic-50 transition"
-          @click="reset"
+          @click="retryExercise"
         >
           <RotateCcw class="w-4 h-4" />
           Try again
