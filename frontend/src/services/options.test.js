@@ -10,6 +10,7 @@ import {
   getOptionsExercises,
   scoreOptionsExercise,
   shuffleOptionsExercise,
+  toggleOptionsAnswer,
 } from './options.js';
 
 const exercise = optionsExercises[0];
@@ -106,6 +107,12 @@ test('normalizeOptionsAnswer trims and uppercases the letter', () => {
   assert.equal(normalizeOptionsAnswer('d'), 'D');
   assert.equal(normalizeOptionsAnswer(''), '');
   assert.equal(normalizeOptionsAnswer(null), '');
+});
+
+test('toggleOptionsAnswer selects an option and clears it when clicked again', () => {
+  assert.equal(toggleOptionsAnswer('', 'b'), 'B');
+  assert.equal(toggleOptionsAnswer('B', 'b'), '');
+  assert.equal(toggleOptionsAnswer('B', 'c'), 'C');
 });
 
 test('checkOptionsAnswer accepts the key case-insensitively', () => {

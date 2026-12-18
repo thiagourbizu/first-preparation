@@ -7,6 +7,7 @@ import {
   getOptionsExercises,
   scoreOptionsExercise,
   shuffleOptionsExercise,
+  toggleOptionsAnswer,
 } from '../services/options.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -103,6 +104,15 @@ function optionClass(gap, letter) {
   return 'border-nordic-200 bg-nordic-50 text-nordic-400';
 }
 
+function toggleAnswer(number, letter) {
+  const next = toggleOptionsAnswer(answers[number], letter);
+  if (next) {
+    answers[number] = next;
+  } else {
+    delete answers[number];
+  }
+}
+
 function submit() {
   result.value = scoreOptionsExercise(exercise.value, answers);
   submitted.value = true;
@@ -179,6 +189,7 @@ function retryExercise() {
       <p class="text-sm text-nordic-500 leading-relaxed">
         Choose the best answer (A, B, C or D) for each gap. One mark per correct answer.
         Option positions are shuffled each time you load or restart an exercise.
+        Click a selected option again to clear it.
       </p>
     </div>
 
@@ -317,13 +328,14 @@ function retryExercise() {
                     ]"
                   >
                     <input
-                      v-model="answers[gap.number]"
+                      :checked="answers[gap.number] === letter"
                       type="radio"
                       :name="`gap-${gap.number}`"
                       :value="letter"
                       :disabled="submitted"
                       :aria-label="`Question ${gap.number}, option ${letter}: ${gap.options[letter]}`"
                       class="sr-only"
+                      @click="toggleAnswer(gap.number, letter)"
                     />
                     <span class="font-heading font-bold text-xs uppercase">
                       {{ letter }}

@@ -18,6 +18,12 @@ export function normalizeOptionsAnswer(value) {
     .toUpperCase();
 }
 
+export function toggleOptionsAnswer(currentAnswer, optionLetter) {
+  const current = normalizeOptionsAnswer(currentAnswer);
+  const option = normalizeOptionsAnswer(optionLetter);
+  return current === option ? '' : option;
+}
+
 function shuffle(items, random) {
   const shuffled = [...items];
   for (let index = shuffled.length - 1; index > 0; index -= 1) {

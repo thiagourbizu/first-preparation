@@ -12,12 +12,14 @@ Test runner: `node --test` via `npm test`; production build via `npm run build`.
 - **S3 — Optional example:** EnglishRevealed exercises have no example gap 0 and must render without one. Flo-Joe exercises keep their example 0.
 - **S4 — Regression coverage and build:** add tests for the 31-exercise catalog, collection counts, answer keys, placeholder order, optional examples, and source grouping. `npm test` passes and `npm run build` succeeds.
 - **S5 — Randomized options:** every Options exercise shuffles its answer options independently on page load, exercise change, and restart, remapping the correct answer letter while preserving option text, explanations, and scoring.
+- **S6 — Clearable selections:** clicking an already-selected Options answer clears that gap's selection.
 
 ## Tasks
 
 - **T1** · S1-S4 · inline · add `optionsWeb.js`, collection metadata in `options.js`, optional-example handling and grouped selector in `OptionsView.vue`, and tests in `options.test.js`. — done
 - **T2** · S2 · inline · move the 4 Book 2 exercises from `extra` to `class-book`; update collection counts and tests. — done
 - **T3** · S5 · inline · add `shuffleOptions`/`shuffleOptionsExercise`, shuffle on initial load, exercise change, and Try again in `OptionsView.vue`, and add regression tests. — done
+- **T4** · S6 · inline · allow clicking a selected option to clear it, add `toggleOptionsAnswer`, and test both selecting and clearing. — done
 
 ## Log
 
@@ -47,3 +49,9 @@ I want to add some randomization in all the options exercises in which every tim
 Do it please! Before you should commit these two exercises to the main branch to correct them"
 - **L9** (implementation, T3 done): added `shuffleOptions` and `shuffleOptionsExercise` in `services/options.js`. `OptionsView.vue` now shuffles each exercise's options on initial load, exercise change, and Try again, remapping the answer letter while preserving option text and scoring. Added regression tests for source immutability, option preservation, answer remapping, scoring, and differing arrangements.
 - **L10** (main fix): committed the two malformed rewrite exercises (`#321` and `#501`) to `main` as `d273054`.
+- **L11** (user request, verbatim): "Perfect. exactly what i wanted.
+
+Now i want to change something.. when we are using the Options exercises when we select the option we want we cannot unmark it. I want to be able to UNMARK the options already marked.
+
+After that, make the PR to the main branch"
+- **L12** (implementation, T4 done): replaced the radio `v-model` with controlled checked state and a click toggle; `OptionsView.vue` now clears a gap's answer when its selected option is clicked again. Added `toggleOptionsAnswer` and a regression test. Added a UI hint about clearing selections.
