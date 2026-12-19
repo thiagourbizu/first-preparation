@@ -1,4 +1,5 @@
 import exercisesData from '../data/exercises.json';
+import { getBookGroup, groupBooks } from './bookGroups.js';
 import { gradeAnswer } from './grader.js';
 
 export const BOOK_LABELS = {
@@ -13,6 +14,11 @@ export const BOOK_LABELS = {
   "ESL Lounge": "Book 4 — ESL Lounge Worksheets",
   "handbook": "Cambridge Official Handbook",
   "ENG XAM": "Cambridge Official Handbook",
+  "EnglishRevealed": "EnglishRevealed — Key Word Transformations",
+  "KSE Academy": "KSE Academy — Key Word Transformations",
+  "Autoenglish": "Autoenglish — Key Word Transformations",
+  "UsingEnglish": "UsingEnglish — Sentence Transformations",
+  "EnglishSmarts": "EnglishSmarts — Key Word Transformations",
 };
 
 export function getBooks() {
@@ -24,7 +30,8 @@ export function getBooks() {
   const booksData = Object.entries(counts).map(([key, count]) => ({
     key,
     title: BOOK_LABELS[key] || (key.charAt(0).toUpperCase() + key.slice(1)),
-    count
+    count,
+    group: getBookGroup(key),
   }));
 
   const sortKey = (b) => {
@@ -35,14 +42,20 @@ export function getBooks() {
     if (k === 'book3') return '3';
     if (k === 'book4') return '4';
     if (k === 'handbook') return '5';
-    return '9';
+    if (k === 'EnglishRevealed') return '6';
+    if (k === 'KSE Academy') return '7';
+    if (k === 'Autoenglish') return '8';
+    if (k === 'UsingEnglish') return '9';
+    if (k === 'EnglishSmarts') return '10';
+    return '99';
   };
 
   booksData.sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
 
   return {
     total_exercises: exercisesData.length,
-    books: booksData
+    books: booksData,
+    book_groups: groupBooks(booksData)
   };
 }
 

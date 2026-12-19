@@ -7,7 +7,7 @@ import {
   checkPracticeAnswer
 } from '../services/exerciseService.js'
 
-const books = ref([])
+const bookGroups = ref([])
 const totalExercises = ref(0)
 const selectedBook = ref('all')
 
@@ -46,7 +46,7 @@ const isWordCountValid = computed(() => {
 async function fetchBooks() {
   try {
     const data = getBooks()
-    books.value = data.books || []
+    bookGroups.value = data.book_groups || []
     totalExercises.value = data.total_exercises || 0
   } catch (e) {
     console.error('Error fetching books', e)
@@ -122,9 +122,11 @@ onMounted(async () => {
           class="bg-transparent border-none text-xs font-semibold text-nordic-700 focus:outline-none cursor-pointer hover:text-nordic-900"
         >
           <option value="all">All Sources ({{ totalExercises }} items)</option>
-          <option v-for="b in books" :key="b.key" :value="b.key">
-            {{ b.title }} ({{ b.count }})
-          </option>
+          <optgroup v-for="group in bookGroups" :key="group.id" :label="group.label">
+            <option v-for="b in group.books" :key="b.key" :value="b.key">
+              {{ b.title }} ({{ b.count }})
+            </option>
+          </optgroup>
         </select>
       </div>
 

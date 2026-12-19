@@ -9,6 +9,7 @@ import {
 
 // Books / dataset sources
 const books = ref([])
+const bookGroups = ref([])
 const totalExercises = ref(0)
 const selectedBook = ref('all')
 
@@ -61,6 +62,7 @@ async function fetchBooks() {
   try {
     const data = getBooks()
     books.value = data.books || []
+    bookGroups.value = data.book_groups || []
     totalExercises.value = data.total_exercises || 0
   } catch (e) {
     console.error('Error fetching books for exam', e)
@@ -207,13 +209,19 @@ onUnmounted(() => {
             class="w-full appearance-none rounded-xl bg-nordic-50 border border-nordic-200 px-3.5 py-2.5 text-xs font-semibold text-nordic-800 hover:border-nordic-400 focus:outline-none focus:ring-2 focus:ring-cobalt/20 focus:border-cobalt transition cursor-pointer pr-10 shadow-2xs"
           >
             <option value="all">All sources ({{ totalExercises }} exercises)</option>
-            <option
-              v-for="b in books"
-              :key="b.key"
-              :value="b.key"
+            <optgroup
+              v-for="group in bookGroups"
+              :key="group.id"
+              :label="group.label"
             >
-              {{ b.title }} ({{ b.count }} exercises)
-            </option>
+              <option
+                v-for="b in group.books"
+                :key="b.key"
+                :value="b.key"
+              >
+                {{ b.title }} ({{ b.count }} exercises)
+              </option>
+            </optgroup>
           </select>
           <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-nordic-400">
             <ChevronDown class="w-4 h-4" />
